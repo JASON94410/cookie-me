@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabrication · COOKIE ME</title>
+<meta name="description" content="Comment nous faisons nos cookies : la pâte, le repos, le façonnage, la cuisson et la mise en boîte.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icone-32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icone-apple.png">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<style>
+.ouverture{padding:56px 0 48px}
+.etapes{padding:0}
+.etapes .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+.etapes ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--trait);counter-reset:e}
+.etapes li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--trait);counter-increment:e}
+.etapes li::before{content:counter(e,decimal-leading-zero);font-size:.875rem;font-weight:500;color:var(--discret);font-variant-numeric:tabular-nums;padding-top:3px}
+.etapes h2{font-size:1.25rem}
+.etapes li p{margin-top:8px;color:var(--texte-2)}
+.etapes .note{margin-top:8px}
+.etapes figure{margin:0;position:sticky;top:96px}
+.etapes figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-carte)}
+.etapes figcaption{margin-top:8px;font-size:.8125rem;color:var(--discret)}
+@media (max-width:860px){
+  .etapes .wrap{grid-template-columns:1fr;gap:32px}
+  .etapes figure{position:static}
+        }
+</style>
+</head>
+<body>
+<header class="entete"></header>
+
+<main>
+  <section class="ouverture" aria-labelledby="titre">
+    <div class="wrap">
+      <h1 class="titre-page" id="titre">Comment nous faisons nos cookies</h1>
+      <p class="intro">Cinq étapes, les mêmes pour les dix recettes, pour des cookies épais, dorés sur les bords et tendres au centre.</p>
+    </div>
+  </section>
+
+  <section class="etapes" aria-label="Les étapes">
+    <div class="wrap">
+      <ol>
+        <li><div><h2>La pâte</h2><p>Le beurre et les sucres d'abord, puis les œufs et la farine. Les garnitures arrivent à la fin, en gros morceaux : chocolat, fruits, éclats de biscuit. On mélange le moins possible pour garder une pâte tendre.</p></div></li>
+        <li><div><h2>Le repos</h2><p>La pâte repose au froid. Le beurre se raffermit, les saveurs se mélangent, et le cookie s'étale moins à la cuisson : il reste épais.</p><p class="note">Repos : 8 heures au réfrigérateur</p></div></li>
+        <li><div><h2>Le façonnage</h2><p>De grosses boules, bien hautes. Pour les recettes à cœur fondant, la garniture va au centre : caramel, crème de pistache, praliné, beurre de cacahuète ou confiture de myrtilles.</p><p class="note">Poids d'un cookie : 80 g. Nous sommes généreux</p></div></li>
+        <li><div><h2>La cuisson</h2><p>Courte. Les cookies sortent quand les bords sont dorés et que le centre paraît encore un peu mou : il finit de prendre en refroidissant.</p><p class="note">Four ventilé à 170 °C, pendant 11 minutes</p></div></li>
+        <li><div><h2>La mise en boîte</h2><p>Une fois refroidis, les cookies sont posés sur du papier de soie dans la boîte kraft, puis fermés avec l'autocollant COOKIE ME.</p><p class="note">Conservation : 2 à 3 jours, dans un endroit sec</p></div></li>
+      </ol>
+      <figure>
+        <img src="assets/photos/07-triple-choco.webp" alt="Cookies Triple Choco avec morceaux de chocolat noir, au lait et blanc" width="1198" height="1202">
+        <figcaption>Triple Choco</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied"></footer>
+<script src="assets/cookies.js?v=4"></script>
+<script>CM.cadre("savoir-faire.html");</script>
+</body>
+</html>

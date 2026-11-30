@@ -1,0 +1,10 @@
+# Fichiers de travail : restent sur l'ordinateur, ne sont pas mis en ligne
+.impeccable
+DESIGN.md
+PRODUCT.md
+.DS_Store
+assets/icone-512.png
+assets/photos/xxl-1kg.webp
+.env*
+.vercel
+.gitignore

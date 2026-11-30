@@ -1,0 +1,144 @@
+/* COOKIE ME : styles communs. Direction : le comptoir d'une biscuiterie le matin.
+   Fond crème chaud, une police (Figtree), un accent chocolat, la couleur va aux photos. */
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url("fonts/figtree-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --fond:#F7F4EE;        /* page */
+  --carte:#FDFBF7;       /* cartes, panneaux */
+  --releve:#EFE9DF;      /* champ actif, survol, sélection douce */
+  --texte:#2A1F17;       /* texte principal */
+  --texte-2:#5E554A;     /* texte secondaire */
+  --discret:#6F665A;     /* notes, méta */
+  --trait:rgb(42 31 23 / .1);
+  --accent:#60351F;      /* chocolat : action principale, sélection */
+  --accent-fonce:#4A2817;
+  --sur-accent:#FDFBF7;
+  --kraft:#C8A379;       /* uniquement la boîte */
+  --erreur:#A52A2A;
+  --police:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r-controle:10px;--r-carte:16px;--r-panneau:20px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-color:#C9BFB0 var(--fond)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}}
+body{margin:0;font:400 1rem/1.6 var(--police);color:var(--texte);background:var(--fond)}
+::selection{background:var(--accent);color:var(--sur-accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+h1,h2,h3{margin:0;font-weight:500;line-height:1.15;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+[hidden]{display:none!important}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.a-completer{background:var(--releve);color:var(--texte);padding:1px 6px;border-radius:4px;font-style:normal;white-space:nowrap}
+
+/* Titres */
+.titre-page{font-size:clamp(2.25rem,4.4vw,3.25rem);line-height:1.08;letter-spacing:-.02em}
+.titre-section{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.01em}
+.intro{margin-top:16px;max-width:36rem;font-size:1.125rem;line-height:1.6;color:var(--texte-2)}
+.meta{font-size:.875rem;color:var(--discret)}
+.note{margin-top:12px;font-size:.8125rem;color:var(--discret)}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:var(--r-controle);
+  border:1px solid var(--accent);background:var(--accent);color:var(--sur-accent);font:500 .9375rem/1 var(--police);text-decoration:none;cursor:var(--c-croque,pointer);
+  transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .1s var(--ease)}
+.btn:hover{background:var(--accent-fonce);border-color:var(--accent-fonce)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--second{background:var(--carte);color:var(--texte);border-color:var(--trait)}
+.btn--second:hover{background:var(--releve);border-color:var(--trait)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.dans-boite{margin:8px 0 0;font-size:.875rem;color:var(--discret);font-variant-numeric:tabular-nums}
+.dans-boite a{color:var(--texte);font-weight:500}
+.pas{display:inline-flex;align-items:center;border:1px solid var(--trait);border-radius:var(--r-controle);background:var(--carte)}
+.pas button{width:36px;height:36px;border:0;background:none;color:var(--texte);display:grid;place-items:center;cursor:var(--c-croque,pointer);border-radius:var(--r-controle)}
+.pas button:hover{background:var(--releve)}
+.pas button[disabled]{opacity:.35;cursor:not-allowed}
+.pas svg{width:16px;height:16px}
+.pas output{min-width:24px;text-align:center;font-weight:500;font-variant-numeric:tabular-nums}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.lien{color:var(--texte);font-weight:500}
+
+/* Numéro de recette : la signature */
+.num{display:inline-flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:500;color:var(--discret);font-variant-numeric:tabular-nums}
+.num::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--encre,var(--accent))}
+
+/* En-tête */
+.entete{position:sticky;top:0;z-index:20;background:rgb(247 244 238 / .96);border-bottom:1px solid var(--trait)}
+.entete .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:32px;height:32px;flex:none}
+.logo span{font-weight:600;font-size:1.0625rem;letter-spacing:.04em}
+.nav{display:flex;align-items:center;gap:8px}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:8px 10px;border-radius:8px;font-size:.9375rem;color:var(--texte-2);text-decoration:none;transition:color .15s,background-color .15s}
+.nav ul a:hover{color:var(--texte);background:var(--releve)}
+.nav ul a[aria-current]{color:var(--texte);font-weight:500}
+.boite-lien{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:var(--r-controle);border:1px solid var(--trait);background:var(--carte);
+  font-size:.9375rem;font-weight:500;text-decoration:none;white-space:nowrap}
+.boite-lien:hover{background:var(--releve)}
+.boite-lien b{font-weight:500;color:var(--discret);font-variant-numeric:tabular-nums}
+.boite-lien svg{width:18px;height:18px}
+.menu-btn{display:none}
+@media (max-width:960px){
+  .nav ul{display:none}
+  .nav.ouvert ul{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;padding:8px 24px 16px;background:var(--fond);border-bottom:1px solid var(--trait)}
+  .nav.ouvert ul a{padding:12px 0}
+  .menu-btn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:var(--r-controle);border:1px solid var(--trait);background:var(--carte);color:var(--texte);cursor:var(--c-croque,pointer)}
+  .menu-btn svg{width:18px;height:18px}
+}
+@media (max-width:480px){.boite-lien span{display:none}}
+
+/* Pied de page */
+.pied{margin-top:96px;border-top:1px solid var(--trait);padding:48px 0 32px;font-size:.9375rem}
+.pied .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}
+.pied h2{font-size:.9375rem;font-weight:500;margin-bottom:12px}
+.pied ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--texte-2)}
+.pied .signature{font-size:1.25rem;font-weight:500}
+.pied small{grid-column:1/-1;padding-top:24px;border-top:1px solid var(--trait);font-size:.8125rem;color:var(--discret)}
+@media (max-width:760px){.pied .wrap{grid-template-columns:1fr}}
+
+/* Champs */
+.champ{display:grid;gap:8px}
+.champ label,.champ legend{font-size:.9375rem;font-weight:500;padding:0}
+.champ input,.champ textarea{width:100%;min-height:44px;padding:10px 12px;border-radius:var(--r-controle);border:1px solid rgb(42 31 23 / .2);background:var(--carte);color:var(--texte);font:inherit;
+  transition:border-color .15s}
+.champ textarea{min-height:140px;resize:vertical}
+.champ input::placeholder,.champ textarea::placeholder{color:#8A8174}
+.champ input:focus,.champ textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.champ [aria-invalid="true"]{border-color:var(--erreur)}
+.erreur{font-size:.875rem;color:var(--erreur)}
+.erreur:empty{display:none}
+
+/* Choix (boutons radio) */
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix label{position:relative}
+.choix input{position:absolute;inset:0;opacity:0;margin:0;cursor:var(--c-croque,pointer)}
+.choix span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:var(--r-controle);border:1px solid var(--trait);background:var(--carte);font-size:.9375rem;cursor:var(--c-croque,pointer);transition:background-color .15s,color .15s,border-color .15s}
+.choix label:hover span{background:var(--releve)}
+.choix input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--sur-accent)}
+.choix input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+
+#annonce{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Curseur : un cookie Raspberry Fleur de Sel, croqué sur ce qui se clique.
+   Seulement avec une souris ; sur téléphone et tablette, rien ne change. */
+@media (pointer:fine){
+  :root{
+    --c-cookie:url("curseur/cookie-40.png") 20 20, auto;
+    --c-croque:url("curseur/cookie-croque-40.png") 20 20, pointer;
+  }
+  @supports (cursor:image-set(url("curseur/cookie-40.png") 1x) 20 20, auto){
+    :root{
+      --c-cookie:image-set(url("curseur/cookie-40.png") 1x, url("curseur/cookie-80.png") 2x) 20 20, auto;
+      --c-croque:image-set(url("curseur/cookie-croque-40.png") 1x, url("curseur/cookie-croque-80.png") 2x) 20 20, pointer;
+    }
+  }
+  html{cursor:var(--c-cookie)}
+  a,button,label,summary,select,[role="tab"],input[type="radio"],input[type="checkbox"]{cursor:var(--c-croque)}
+  input:not([type="radio"]):not([type="checkbox"]),textarea{cursor:text}
+}

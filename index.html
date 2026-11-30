@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COOKIE ME · Une bouchée de bonheur</title>
+<meta name="description" content="COOKIE ME, biscuiterie artisanale : dix cookies épais, du Dark Choco au Raspberry Fleur de Sel, en boîte de 4, 6 ou 10.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icone-32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icone-apple.png">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<style>
+.ouverture{padding:64px 0 96px}
+.ouverture .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.ouverture h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.04;letter-spacing:-.03em}
+
+.vitrine{background:var(--carte);border:1px solid var(--trait);border-radius:var(--r-panneau);padding:12px}
+.vitrine__photo{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--releve)}
+.vitrine__photo img{width:100%;height:100%;object-fit:cover}
+.vitrine__info{display:grid;gap:4px;padding:16px 8px 12px}
+.vitrine__info h2{font-size:1.25rem}
+.vitrine__info>p{color:var(--texte-2);font-size:.9375rem}
+.vitrine__achat{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:12px}
+.vitrine__achat .dans-boite{margin:0}
+.vignettes{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:4px 4px 4px}
+.vignettes button{display:block;width:100%;padding:0;border:0;border-radius:8px;background:none;opacity:.7;transition:opacity .15s}
+.vignettes button:hover{opacity:1}
+.vignettes img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.vignettes button[aria-pressed="true"]{opacity:1;outline:2px solid var(--accent);outline-offset:2px}
+
+.histoire{padding:96px 0 0}
+.histoire .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.histoire img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-carte)}
+.histoire p+p{margin-top:16px}
+.histoire .texte p{color:var(--texte-2);max-width:34rem}
+
+.boite{padding:80px 0;background:var(--carte);border-block:1px solid var(--trait);scroll-margin-top:64px}
+.boite__tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:40px}
+.boite__tete .intro{margin-top:8px;max-width:36rem}
+.boite__corps{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px;align-items:start}
+.tailles{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--releve)}
+.tailles button{min-height:36px;padding:0 14px;border:0;border-radius:8px;background:transparent;color:var(--texte-2);font:500 .9375rem/1 var(--police)}
+.tailles button[aria-checked="true"]{background:var(--carte);color:var(--texte);box-shadow:0 1px 2px rgb(42 31 23 / .08)}
+.cote{position:sticky;top:88px}
+.prix{display:flex;align-items:baseline;gap:12px;margin-top:20px;color:var(--texte-2);font-size:.9375rem}
+.prix strong{color:var(--texte);font-weight:500;font-size:2rem;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+
+/* Le cookie XXL, dans sa boîte plate façon pizza */
+.xxl{padding:96px 0 0}
+.xxl .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.plat{position:relative;padding:20px;border-radius:var(--r-panneau);background:var(--kraft);box-shadow:0 24px 40px -24px rgb(42 31 23 / .5)}
+.plat::before{content:"XXL";position:absolute;top:-14px;left:24px;padding:4px 12px;border-radius:8px;background:var(--accent);color:#fff;font:600 .875rem/1.2 var(--police);letter-spacing:.04em}
+.plat img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;box-shadow:inset 0 3px 8px rgb(42 31 23 / .22)}
+.xxl .accroche{margin-top:8px;font-size:1.25rem;color:var(--texte)}
+.xxl ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--texte-2)}
+.xxl li{display:flex;gap:10px}
+.xxl li::before{content:"";flex:none;width:6px;height:6px;margin-top:.6em;border-radius:50%;background:var(--kraft)}
+.xxl .prix{margin-top:24px}
+.cote .actions{margin-top:16px}
+
+/* La boîte à gâteaux, couvercle ouvert vers l'arrière */
+.carton{perspective:900px;padding-top:8px}
+.couvercle{position:relative;height:72px;margin:0 6%;border-radius:12px 12px 4px 4px;background:#B98F63;transform-origin:50% 100%;transform:rotateX(58deg);display:grid;place-items:center}
+.couvercle svg{width:44px;height:44px;transform:scaleY(1.6)}
+.bac{position:relative;padding:16px;border-radius:6px 6px var(--r-panneau) var(--r-panneau);background:var(--kraft);box-shadow:0 16px 32px -18px rgb(42 31 23 / .45)}
+.fenetre{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:10px;padding:14px;border-radius:10px;background:#F4EEE4;box-shadow:inset 0 3px 8px rgb(42 31 23 / .22)}
+.case{position:relative;aspect-ratio:1;border-radius:8px;display:grid;place-items:center;background:#FBF8F2;color:var(--discret);font-size:.8125rem;font-variant-numeric:tabular-nums}
+.case img{position:absolute;inset:6%;width:88%;height:88%;object-fit:cover;border-radius:50%;box-shadow:0 3px 6px rgb(42 31 23 / .3)}
+.case--nouveau img{animation:pose .25s ease-out}
+@keyframes pose{from{transform:scale(.85);opacity:.4}to{transform:none;opacity:1}}
+.case button{position:absolute;top:-6px;right:-6px;width:24px;height:24px;border-radius:50%;border:0;background:var(--carte);color:var(--texte);display:grid;place-items:center;box-shadow:0 1px 3px rgb(42 31 23 / .25)}
+.case button svg{width:14px;height:14px}
+.kraft__pied{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;color:#3A2A1C;font-size:.9375rem;font-weight:500;font-variant-numeric:tabular-nums}
+
+/* Les dix cookies, à côté de la boîte */
+.etal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 16px;list-style:none;margin:0;padding:0}
+.etal li{display:flex;flex-direction:column;gap:6px}
+.etal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.etal li.choisi img{outline:2px solid var(--accent);outline-offset:2px}
+.etal b{font-size:.875rem;font-weight:500;line-height:1.3;min-height:2.6em}
+.etal .num{font-size:.75rem}
+.etal .pas{margin-top:auto;justify-content:space-between}
+
+
+.actions-bas{display:none}
+@media (prefers-reduced-motion:reduce){.case--nouveau img{animation:none}}
+@media (max-width:900px){
+  .ouverture{padding:40px 0 64px}
+  .ouverture .wrap,.histoire .wrap,.xxl .wrap,.boite__corps{grid-template-columns:1fr;gap:32px}
+  .cote{position:sticky;top:64px;z-index:2;background:var(--carte);padding:8px 0 12px;margin-inline:-4px}
+  .couvercle,.cote .actions{display:none}
+  .cote .prix{margin-top:8px}.cote .prix strong{font-size:1.5rem}
+  .bac{padding:10px}.fenetre{padding:10px;gap:6px;grid-template-columns:repeat(var(--cols-m,6),minmax(0,1fr))}
+  .case button{width:20px;height:20px;top:-5px;right:-5px}
+  .etal{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .actions-bas{display:flex!important}
+  .vignettes{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media (max-width:520px){
+  .etal{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<header class="entete"></header>
+
+<main>
+  <section class="ouverture" aria-labelledby="titre">
+    <div class="wrap">
+      <div>
+        <h1 id="titre">Dix cookies épais, du Dark Choco au Raspberry Fleur de Sel</h1>
+        <p class="intro">Des recettes faites maison : quelques classiques au chocolat, et des associations plus étonnantes. Remplissez une boîte de 4, 6 ou 10 cookies, en mélangeant les recettes comme vous voulez.</p>
+        <div class="actions">
+          <a class="btn" href="#boite">Composer ma boîte</a>
+          <a class="btn btn--second" href="cookies.html">Trouver mon cookie parfait</a>
+        </div>
+      </div>
+
+      <div class="vitrine">
+        <div class="vitrine__photo"><img id="v-photo" src="assets/photos/03-raspberry-fleur-de-sel.webp" alt="" width="1198" height="1202"></div>
+        <div class="vitrine__info" aria-live="polite">
+          <span class="num" id="v-num">03</span>
+          <h2 id="v-nom">Raspberry Fleur de Sel</h2>
+          <p id="v-desc">Framboise, chocolat blanc et pointe de fleur de sel</p>
+          <div class="vitrine__achat">
+            <button class="btn" type="button" id="v-ajout"><svg aria-hidden="true"><use href="#i-plus"/></svg><span>Ajouter à ma boîte</span></button>
+            <p class="dans-boite"></p>
+          </div>
+        </div>
+        <ul class="vignettes" id="vignettes" aria-label="Les dix cookies"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="boite" id="boite" aria-labelledby="titre-boite">
+    <div class="wrap">
+      <div class="boite__tete">
+        <div>
+          <h2 class="titre-section" id="titre-boite">Composer votre boîte</h2>
+          <p class="intro">Choisissez la taille, puis le nombre de chaque cookie avec les boutons + et −. Vous pouvez prendre plusieurs fois la même recette.</p>
+        </div>
+        <div class="tailles" role="radiogroup" aria-label="Taille de la boîte">
+          <button type="button" role="radio" aria-checked="false" data-taille="4">4 cookies</button>
+          <button type="button" role="radio" aria-checked="true" data-taille="6">6 cookies</button>
+          <button type="button" role="radio" aria-checked="false" data-taille="10">10 cookies</button>
+        </div>
+      </div>
+      <div class="boite__corps">
+        <div class="cote">
+          <div class="carton">
+            <div class="couvercle" aria-hidden="true"><svg><use href="#logo-rond"/></svg></div>
+            <div class="bac">
+              <div class="fenetre" id="fenetre" aria-label="Votre boîte"></div>
+              <div class="kraft__pied"><span id="remplissage">0 sur 6</span><span id="reste"></span></div>
+            </div>
+          </div>
+          <p class="prix" id="prix"></p>
+          <div class="actions">
+            <a class="btn" href="contact.html?sujet=coffret">Demander cette boîte</a>
+            <button class="btn btn--second" type="button" data-vider>Vider la boîte</button>
+          </div>
+        </div>
+        <div>
+          <ul class="etal" id="etal" aria-label="Les dix cookies"></ul>
+          <div class="actions actions-bas">
+            <a class="btn" href="contact.html?sujet=coffret">Demander cette boîte</a>
+            <button class="btn btn--second" type="button" data-vider>Vider la boîte</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="xxl" aria-labelledby="titre-xxl">
+    <div class="wrap">
+      <div class="plat"><img src="assets/photos/xxl-1kg-v2.webp" alt="Un cookie XXL rond de 1 kilo au cacao, avec des morceaux de chocolat noir, au lait et blanc, sur une planche en bois" loading="lazy" width="1536" height="1024"></div>
+      <div>
+        <h2 class="titre-section" id="titre-xxl">Le cookie XXL</h2>
+        <p class="accroche">1 kilo de pur plaisir</p>
+        <ul>
+          <li>Un seul cookie rond, à partager</li>
+          <li>Dans la recette de votre choix, parmi nos dix</li>
+          <li>À commander 72 heures à l'avance</li>
+        </ul>
+        <p class="prix"><strong>70 €</strong> le cookie de 1 kg</p>
+        <div class="actions"><a class="btn" href="xxl.html">Commander mon XXL</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="histoire" aria-labelledby="titre-histoire">
+    <div class="wrap">
+      <img src="assets/photos/06-peanut-butter.webp" alt="Cookies Peanut Butter coupés en deux, empilés" loading="lazy" width="832" height="1192">
+      <div class="texte">
+        <h2 class="titre-section" id="titre-histoire">Une biscuiterie, dix recettes</h2>
+        <p style="margin-top:16px">COOKIE ME fait des cookies épais, avec beaucoup de garniture. Il y a le Dark Choco pour les amateurs de chocolat noir, et des recettes moins attendues comme le Raspberry Fleur de Sel.</p>
+        <p>Chacun a son goût bien à lui. À vous de trouver le vôtre.</p>
+        <p style="margin-top:24px"><a class="lien" href="histoire.html">Lire notre histoire</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied"></footer>
+
+<script src="assets/cookies.js?v=4"></script>
+<script>
+(() => {
+  const {COOKIES, trouver, boite, cadre, annonce, brancherAjout} = CM;
+  cadre("index.html");
+  const $ = s => document.querySelector(s);
+  let actif = "03";
+
+  $("#vignettes").innerHTML = COOKIES.map(c => `<li><button type="button" data-n="${c.n}" aria-pressed="false" aria-label="${c.n}, ${c.nom}"><img src="${c.photo}" alt="" width="120" height="120" loading="lazy"></button></li>`).join("");
+  const majAjout = brancherAjout($("#v-ajout"), () => actif);
+  function montrer(n){
+    actif = n; const c = trouver(n);
+    $("#v-photo").src = c.photo; $("#v-photo").alt = `Cookie ${c.nom}`;
+    $("#v-num").textContent = c.n; $("#v-num").style.setProperty("--encre", c.encre);
+    $("#v-nom").textContent = c.nom; $("#v-desc").textContent = c.desc;
+    document.querySelectorAll("#vignettes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.n === n));
+    majAjout();
+  }
+  $("#etal").innerHTML = COOKIES.map(c => `<li data-n="${c.n}"><img src="${c.photo}" alt="" width="160" height="160" loading="lazy">
+    <span class="num" style="--encre:${c.encre}">${c.n}</span><b>${c.nom}</b>
+    <div class="pas"><button type="button" data-moins aria-label="Un ${c.nom} de moins"><svg aria-hidden="true"><use href="#i-moins"/></svg></button><output aria-live="polite">0</output><button type="button" data-plus aria-label="Un ${c.nom} de plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></button></div></li>`).join("");
+  let dernier = -1;
+  $("#etal").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return; const n = b.closest("li").dataset.n, c = trouver(n);
+    if (b.hasAttribute("data-plus")) { if (boite.ajouter(n)) { dernier = boite.liste().length - 1; annonce(`${c.nom} : ${boite.combien(n)}`); } else annonce("Votre boîte est pleine"); }
+    else { boite.retirerUn(n); annonce(`${c.nom} : ${boite.combien(n)}`); }
+    document.dispatchEvent(new CustomEvent("cm:boite"));
+  });
+  $("#vignettes").addEventListener("click", e => { const b = e.target.closest("button"); if (b) montrer(b.dataset.n); });
+
+  function majBoite(){
+    const t = boite.taille(), l = boite.liste();
+    document.querySelectorAll(".tailles button").forEach(b => b.setAttribute("aria-checked", +b.dataset.taille === t));
+    $("#fenetre").style.setProperty("--cols", t === 4 ? 2 : t === 6 ? 3 : 5);
+    $("#fenetre").style.setProperty("--cols-m", t === 10 ? 5 : t);
+    let html = "";
+    for (let i = 0; i < t; i++){
+      const c = l[i] && trouver(l[i]);
+      html += c ? `<div class="case${i === dernier ? " case--nouveau" : ""}"><img src="${c.photo}" alt="${c.nom}"><button type="button" data-case="${i}" aria-label="Retirer ce ${c.nom}"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div>`
+                : `<div class="case" aria-hidden="true">${i + 1}</div>`;
+    }
+    $("#fenetre").innerHTML = html;
+    const prix = {4:26, 6:36, 10:55}[t];
+    $("#prix").innerHTML = `<strong>${prix} €</strong>`;
+    $("#remplissage").textContent = `${l.length} sur ${t}`;
+    $("#reste").textContent = l.length >= t ? "Boîte complète" : l.length ? `Encore ${t - l.length} place${t - l.length > 1 ? "s" : ""}` : "Boîte vide";
+    dernier = -1;
+    const pleine = l.length >= t;
+    document.querySelectorAll("#etal li").forEach(li => { const k = boite.combien(li.dataset.n); li.querySelector("output").textContent = k; li.classList.toggle("choisi", k > 0); li.querySelector("[data-moins]").disabled = !k; li.querySelector("[data-plus]").disabled = pleine; });
+    majAjout();
+  }
+  document.querySelectorAll(".tailles button").forEach(b => b.addEventListener("click", () => { boite.setTaille(+b.dataset.taille); document.dispatchEvent(new CustomEvent("cm:boite")); }));
+  $("#fenetre").addEventListener("click", e => { const b = e.target.closest("[data-case]"); if (!b) return; boite.retirerCase(+b.dataset.case); annonce("Cookie retiré"); document.dispatchEvent(new CustomEvent("cm:boite")); });
+  document.querySelectorAll("[data-vider]").forEach(v => v.addEventListener("click", () => { boite.vider(); annonce("Boîte vidée"); document.dispatchEvent(new CustomEvent("cm:boite")); }));
+  document.addEventListener("cm:boite", majBoite);
+
+  montrer(actif); majBoite();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.498Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "xxl.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.519Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "savoir-faire.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.536Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "journal.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.551Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.564Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "histoire.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.581Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cookies.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.606Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "cookie.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.623Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "contact.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.649Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "article.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.663Z",
+        "reason": "design direction: fond crème #F7F4EE choisi lors de la passe unslop et noté dans la fiche projet COOKIE ME"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T16:27:38.681Z",
+        "reason": "faux positif: section .boite pleine largeur, texte dans .wrap avec 24px de marge latérale et 80px verticaux"
+      }
+    ]
+  }
+}

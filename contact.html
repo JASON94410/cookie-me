@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · COOKIE ME</title>
+<meta name="description" content="Une question, une boîte à offrir, un événement : écrivez à COOKIE ME.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icone-32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icone-apple.png">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<style>
+.contact{padding:56px 0 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.infos{margin:40px 0 0;display:grid;grid-template-columns:120px 1fr;gap:12px 16px}
+.infos dt{color:var(--discret)}
+.infos dd{margin:0}
+.formulaire{background:var(--carte);border:1px solid var(--trait);border-radius:var(--r-panneau);padding:32px}
+.formulaire form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.large{grid-column:1/-1}
+fieldset.champ{border:0;margin:0;padding:0;min-width:0}
+fieldset.champ legend{margin-bottom:8px}
+.joindre{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--r-controle);background:var(--releve);font-size:.9375rem}
+.joindre input{width:18px;height:18px;accent-color:var(--accent)}
+.joindre .ronds{display:flex;gap:4px;margin-left:auto}
+.joindre .ronds img{width:32px;height:32px;border-radius:6px;object-fit:cover}
+.envoi{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.envoi .btn[aria-busy="true"]{opacity:.7;cursor:progress}
+.merci h2{font-size:1.5rem}
+.merci p{margin-top:12px;color:var(--texte-2)}
+.merci .btn{margin-top:24px}
+@media (max-width:900px){.contact .wrap{grid-template-columns:1fr;gap:40px}}
+@media (max-width:560px){.formulaire{padding:20px}.formulaire form{grid-template-columns:1fr}.infos{grid-template-columns:1fr;gap:2px}.infos dd{margin-bottom:12px}.joindre{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="entete"></header>
+
+<main class="contact">
+  <div class="wrap">
+    <div>
+      <h1 class="titre-page">Contact</h1>
+      <p class="intro">Une question sur une recette, une boîte à offrir, des cookies pour un événement : écrivez-nous, nous vous répondrons.</p>
+      <dl class="infos">
+        <dt>Adresse</dt><dd>121 rue du Paradis, Paris</dd>
+        <dt>Horaires</dt><dd>7 jours sur 7, de 10 h à 19 h</dd>
+        <dt>E-mail</dt><dd><a href="mailto:jason.seban.pati@hotmail.fr">jason.seban.pati@hotmail.fr</a></dd>
+        <dt>Réponse sous</dt><dd>24 à 48 heures</dd>
+        <dt>Réseaux</dt><dd><a href="https://www.instagram.com/accounts/emailsignup/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></dd>
+      </dl>
+    </div>
+
+    <section class="formulaire" aria-label="Formulaire de contact">
+      <form id="form" novalidate>
+        <div class="champ"><label for="nom">Prénom et nom</label><input id="nom" name="nom" autocomplete="name" required aria-describedby="e-nom"><p class="erreur" id="e-nom"></p></div>
+        <div class="champ"><label for="mail">E-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required aria-describedby="e-mail"><p class="erreur" id="e-mail"></p></div>
+        <fieldset class="champ large">
+          <legend>Sujet</legend>
+          <div class="choix">
+            <label><input type="radio" name="sujet" value="question" checked><span>Une question</span></label>
+            <label><input type="radio" name="sujet" value="coffret"><span>Une boîte à offrir</span></label>
+            <label><input type="radio" name="sujet" value="xxl"><span>Un cookie XXL</span></label>
+            <label><input type="radio" name="sujet" value="evenement"><span>Un événement</span></label>
+            <label><input type="radio" name="sujet" value="autre"><span>Autre</span></label>
+          </div>
+        </fieldset>
+        <div class="joindre" id="joindre" hidden>
+          <input type="checkbox" id="avec-boite" name="boite" checked>
+          <label for="avec-boite" id="l-boite">Joindre ma boîte</label>
+          <span class="ronds" id="ronds" aria-hidden="true"></span>
+        </div>
+        <div class="champ large"><label for="message">Message</label><textarea id="message" name="message" required aria-describedby="e-message" placeholder="Par exemple : une boîte de 10 pour le 12 décembre, livrée au bureau"></textarea><p class="erreur" id="e-message"></p></div>
+        <div class="envoi">
+          <button class="btn" type="submit" id="envoyer">Envoyer le message</button>
+          <p class="meta">Votre messagerie s'ouvre avec le message prêt à envoyer</p>
+        </div>
+      </form>
+      <div class="merci" id="merci" hidden tabindex="-1">
+        <h2>Merci <span id="m-nom"></span></h2>
+        <p>Votre messagerie vient de s'ouvrir avec votre message. Il ne reste qu'à l'envoyer : nous vous répondons sous 24 à 48 heures.</p>
+        <button class="btn btn--second" type="button" id="encore">Écrire un autre message</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="pied"></footer>
+<script src="assets/cookies.js?v=4"></script>
+<script>
+(() => {
+  CM.cadre("contact.html");
+  const $ = s => document.querySelector(s);
+  const liste = CM.boite.liste();
+  if (liste.length) {
+    $("#joindre").hidden = false;
+    $("#l-boite").textContent = `Joindre ma boîte (${liste.length} cookie${liste.length > 1 ? "s" : ""})`;
+    $("#ronds").innerHTML = liste.slice(0, 10).map(n => `<img src="${CM.trouver(n).photo}" alt="" width="32" height="32">`).join("");
+  }
+  const sujet = new URLSearchParams(location.search).get("sujet");
+  if (sujet === "coffret") document.querySelector('input[value="coffret"]').checked = true;
+  if (sujet === "xxl") {
+    document.querySelector('input[value="xxl"]').checked = true;
+    $("#avec-boite").checked = false;
+    let x = null; try { x = JSON.parse(localStorage.getItem("cm-xxl")); } catch {}
+    if (x && CM.trouver(x.recette)) $("#message").value = `Bonjour, je voudrais un cookie XXL de 1 kg, recette ${CM.trouver(x.recette).nom}, pour le ${x.date}.` + (x.mot ? ` Message sur le cookie : « ${x.mot} ».` : "");
+  }
+
+  const regles = {
+    nom: v => v.trim() ? "" : "Indiquez votre prénom et votre nom",
+    mail: v => !v.trim() ? "Indiquez votre e-mail pour que nous puissions vous répondre" : /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? "" : "Cet e-mail semble incomplet : vérifiez le @ et la fin (.fr, .com)",
+    message: v => v.trim().length >= 10 ? "" : "Écrivez au moins quelques mots"
+  };
+  function verifier(id){
+    const el = document.getElementById(id), msg = regles[id](el.value);
+    el.setAttribute("aria-invalid", !!msg); document.getElementById(`e-${id}`).textContent = msg;
+    return !msg;
+  }
+  Object.keys(regles).forEach(id => {
+    const el = document.getElementById(id);
+    el.addEventListener("blur", () => { if (el.value) verifier(id); });
+    el.addEventListener("input", () => { if (el.getAttribute("aria-invalid") === "true") verifier(id); });
+  });
+  $("#form").addEventListener("submit", e => {
+    e.preventDefault();
+    const ok = Object.keys(regles).map(verifier);
+    if (ok.includes(false)) { document.getElementById(Object.keys(regles)[ok.indexOf(false)]).focus(); return; }
+    const sujets = {question:"Une question", coffret:"Une boîte à offrir", xxl:"Un cookie XXL", evenement:"Un événement", autre:"Autre"};
+    const sujet = sujets[document.querySelector('input[name="sujet"]:checked').value];
+    let corps = `${$("#message").value.trim()}\n\n${$("#nom").value.trim()}\n${$("#mail").value.trim()}`;
+    if (!$("#joindre").hidden && $("#avec-boite").checked) {
+      const compte = {}; liste.forEach(n => compte[n] = (compte[n] || 0) + 1);
+      corps += `\n\nMa boîte (${liste.length} cookies) :\n` + Object.entries(compte).map(([n, k]) => `${k} × ${CM.trouver(n).nom}`).join("\n");
+    }
+    location.href = `mailto:jason.seban.pati@hotmail.fr?subject=${encodeURIComponent("COOKIE ME · " + sujet)}&body=${encodeURIComponent(corps)}`;
+    const b = $("#envoyer"); b.setAttribute("aria-busy", "true"); b.disabled = true;
+    setTimeout(() => {
+      $("#m-nom").textContent = $("#nom").value.trim().split(" ")[0];
+      $("#form").hidden = true; $("#merci").hidden = false; $("#merci").focus();
+      b.removeAttribute("aria-busy"); b.disabled = false;
+    }, 500);
+  });
+  $("#encore").addEventListener("click", () => { $("#form").reset(); $("#merci").hidden = true; $("#form").hidden = false; $("#nom").focus(); });
+})();
+</script>
+</body>
+</html>

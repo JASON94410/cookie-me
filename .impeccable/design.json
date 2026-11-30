@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T19:09:05+00:00",
+  "title": "Design System: COOKIE ME",
+  "extensions": {
+    "colorMeta": {
+      "kraft": {
+        "role": "neutral",
+        "displayName": "Kraft",
+        "canonical": "#C8A379",
+        "oklch": "oklch(73.9% 0.071 69.9)",
+        "tonalRamp": [
+          "#120901",
+          "#31210E",
+          "#543D22",
+          "#795B37",
+          "#9C7C57",
+          "#BBA082",
+          "#DAC5AE",
+          "#FBECDC"
+        ]
+      },
+      "creme": {
+        "role": "neutral",
+        "displayName": "Crème",
+        "canonical": "#F7EEE4",
+        "oklch": "oklch(95.3% 0.017 70.5)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#282420",
+          "#46413B",
+          "#676058",
+          "#888179",
+          "#AAA49D",
+          "#CDC8C3",
+          "#F1EEEA"
+        ]
+      },
+      "chocolat": {
+        "role": "primary",
+        "displayName": "Chocolat",
+        "canonical": "#60351F",
+        "oklch": "oklch(37.8% 0.071 46.9)",
+        "tonalRamp": [
+          "#140803",
+          "#351F14",
+          "#59392A",
+          "#805641",
+          "#A37761",
+          "#C19C8A",
+          "#E0C2B4",
+          "#FFEAE0"
+        ]
+      },
+      "caramel": {
+        "role": "tertiary",
+        "displayName": "Caramel",
+        "canonical": "#A66B42",
+        "oklch": "oklch(58.2% 0.094 54.5)",
+        "tonalRamp": [
+          "#160700",
+          "#381D09",
+          "#5E371B",
+          "#87532E",
+          "#AA744F",
+          "#C89A7C",
+          "#E5C1AA",
+          "#FFE9D9"
+        ]
+      },
+      "sauge": {
+        "role": "secondary",
+        "displayName": "Sauge",
+        "canonical": "#68704B",
+        "oklch": "oklch(52.8% 0.056 118.3)",
+        "tonalRamp": [
+          "#0A0C04",
+          "#232716",
+          "#40452C",
+          "#5E6544",
+          "#7F8764",
+          "#A2A98C",
+          "#C7CCB6",
+          "#EDF1E1"
+        ]
+      },
+      "encre": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "canonical": "#3E2113",
+        "oklch": "oklch(28.3% 0.051 45.8)",
+        "tonalRamp": [
+          "#120905",
+          "#312119",
+          "#533C31",
+          "#78594B",
+          "#9B7A6B",
+          "#BA9E92",
+          "#DAC4BA",
+          "#FAEBE4"
+        ]
+      },
+      "encre-douce": {
+        "role": "neutral",
+        "displayName": "Encre douce",
+        "canonical": "#4E311F",
+        "oklch": "oklch(34.4% 0.051 52.1)",
+        "tonalRamp": [
+          "#120904",
+          "#302017",
+          "#503A2D",
+          "#735746",
+          "#957663",
+          "#B39888",
+          "#D5BFB2",
+          "#FBEBE2"
+        ]
+      },
+      "sauge-encre": {
+        "role": "secondary",
+        "displayName": "Sauge encre",
+        "canonical": "#353A20",
+        "oklch": "oklch(33.6% 0.043 117.6)",
+        "tonalRamp": [
+          "#0B0C05",
+          "#242719",
+          "#404431",
+          "#5F644B",
+          "#80866C",
+          "#A3A892",
+          "#C7CBBA",
+          "#EDF0E4"
+        ]
+      },
+      "dos": {
+        "role": "neutral",
+        "displayName": "Dos",
+        "canonical": "#EFE3D3",
+        "oklch": "oklch(92.1% 0.025 75.3)",
+        "tonalRamp": [
+          "#0E0B07",
+          "#29241E",
+          "#484137",
+          "#696053",
+          "#8B8174",
+          "#ACA499",
+          "#CFC8BF",
+          "#F2EEE8"
+        ]
+      },
+      "soie": {
+        "role": "neutral",
+        "displayName": "Soie",
+        "canonical": "#FBF6EF",
+        "oklch": "oklch(97.5% 0.011 76.6)",
+        "tonalRamp": [
+          "#0C0B09",
+          "#272522",
+          "#44413D",
+          "#64615B",
+          "#86827C",
+          "#A8A4A0",
+          "#CBC9C5",
+          "#F0EEEB"
+        ]
+      },
+      "creme-voilee": {
+        "role": "neutral",
+        "displayName": "Crème voilée",
+        "canonical": "#EAD9C6",
+        "oklch": "oklch(89.4% 0.032 70.5)",
+        "tonalRamp": [
+          "#0E0A06",
+          "#2B241C",
+          "#4A4035",
+          "#6C5F50",
+          "#8E8070",
+          "#AFA396",
+          "#D1C7BD",
+          "#F4EDE6"
+        ],
+        "note": "Valeur écrite en dur dans le CSS (2 usages), pas encore de variable."
+      },
+      "brun-crayon": {
+        "role": "neutral",
+        "displayName": "Brun crayon",
+        "canonical": "#8A6A55",
+        "oklch": "oklch(55.1% 0.052 54.7)",
+        "tonalRamp": [
+          "#120904",
+          "#2F2016",
+          "#503A2C",
+          "#735745",
+          "#957662",
+          "#B39887",
+          "#D5BFB1",
+          "#FBEBE1"
+        ]
+      },
+      "ficelle": {
+        "role": "tertiary",
+        "displayName": "Ficelle",
+        "canonical": "#8A6043",
+        "oklch": "oklch(52.6% 0.069 55.2)",
+        "tonalRamp": [
+          "#140802",
+          "#331F10",
+          "#553825",
+          "#79543B",
+          "#9C7358",
+          "#BA967F",
+          "#DABEAB",
+          "#FFEADD"
+        ]
+      },
+      "surligneur-a-completer": {
+        "role": "neutral",
+        "displayName": "Surligneur à compléter",
+        "canonical": "#F1DFC9",
+        "oklch": "oklch(91.2% 0.035 72.9)",
+        "tonalRamp": [
+          "#0F0A06",
+          "#2B241B",
+          "#4B4033",
+          "#6D5F4D",
+          "#8F806D",
+          "#AFA394",
+          "#D1C7BC",
+          "#F4EDE5"
+        ],
+        "note": "Provisoire : marque les informations manquantes."
+      },
+      "erreur": {
+        "role": "error",
+        "displayName": "Erreur",
+        "canonical": "#8A1F38",
+        "oklch": "oklch(42.4% 0.142 12.6)",
+        "tonalRamp": [
+          "#1E0005",
+          "#430D19",
+          "#6C2230",
+          "#973949",
+          "#BF5767",
+          "#DA808B",
+          "#F6ADB5",
+          "#FFDFE3"
+        ]
+      },
+      "erreur-fond": {
+        "role": "error",
+        "displayName": "Fond d'erreur",
+        "canonical": "#FBEFEF",
+        "oklch": "oklch(96.2% 0.013 17.4)",
+        "tonalRamp": [
+          "#0D0A0A",
+          "#282323",
+          "#453E3E",
+          "#645B5B",
+          "#847A7A",
+          "#A59C9C",
+          "#C9C2C2",
+          "#F2EDED"
+        ]
+      },
+      "encre-recette-01": {
+        "role": "tertiary",
+        "displayName": "01 Dark Choco",
+        "canonical": "#3B1E12",
+        "oklch": "oklch(27.2% 0.050 42.8)",
+        "tonalRamp": [
+          "#130805",
+          "#301F19",
+          "#513930",
+          "#745649",
+          "#967567",
+          "#B4978B",
+          "#D6BEB5",
+          "#FCEAE4"
+        ]
+      },
+      "encre-recette-02": {
+        "role": "tertiary",
+        "displayName": "02 Salted Caramel",
+        "canonical": "#8F4A1A",
+        "oklch": "oklch(48.6% 0.110 51.3)",
+        "tonalRamp": [
+          "#190500",
+          "#3B1902",
+          "#613111",
+          "#894B23",
+          "#AE6A40",
+          "#CA8F6C",
+          "#E8B89D",
+          "#FFE7D3"
+        ]
+      },
+      "encre-recette-03": {
+        "role": "tertiary",
+        "displayName": "03 Raspberry Fleur de Sel",
+        "canonical": "#9A2742",
+        "oklch": "oklch(46.3% 0.151 11.9)",
+        "tonalRamp": [
+          "#1F0005",
+          "#450A19",
+          "#6E1F30",
+          "#9A3549",
+          "#C25467",
+          "#DD7E8B",
+          "#F9ACB4",
+          "#FFDEE3"
+        ]
+      },
+      "encre-recette-04": {
+        "role": "tertiary",
+        "displayName": "04 Pistachio Dream",
+        "canonical": "#56663A",
+        "oklch": "oklch(48.5% 0.068 125.2)",
+        "tonalRamp": [
+          "#080D02",
+          "#202711",
+          "#394426",
+          "#55643D",
+          "#74845A",
+          "#97A581",
+          "#BEC9AC",
+          "#EAF2DE"
+        ]
+      },
+      "encre-recette-05": {
+        "role": "tertiary",
+        "displayName": "05 Lemon Cloud",
+        "canonical": "#735A12",
+        "oklch": "oklch(48.0% 0.091 88.0)",
+        "tonalRamp": [
+          "#120A00",
+          "#2F2201",
+          "#4E3D0E",
+          "#715B1F",
+          "#927A3D",
+          "#B19C6B",
+          "#D3C39C",
+          "#F9EED2"
+        ]
+      },
+      "encre-recette-06": {
+        "role": "tertiary",
+        "displayName": "06 Peanut Butter",
+        "canonical": "#7E5218",
+        "oklch": "oklch(47.7% 0.092 68.9)",
+        "tonalRamp": [
+          "#150800",
+          "#341E03",
+          "#573812",
+          "#7C5424",
+          "#9F7341",
+          "#BC976D",
+          "#DDBE9E",
+          "#FFEAD4"
+        ]
+      },
+      "encre-recette-07": {
+        "role": "tertiary",
+        "displayName": "07 Triple Choco",
+        "canonical": "#522A2A",
+        "oklch": "oklch(33.8% 0.060 20.7)",
+        "tonalRamp": [
+          "#140707",
+          "#331D1D",
+          "#553636",
+          "#795251",
+          "#9C706F",
+          "#BA9392",
+          "#DBBBBA",
+          "#FFE8E7"
+        ]
+      },
+      "encre-recette-08": {
+        "role": "tertiary",
+        "displayName": "08 Speculoos Crunch",
+        "canonical": "#874320",
+        "oklch": "oklch(46.2% 0.105 45.8)",
+        "tonalRamp": [
+          "#190500",
+          "#3B1907",
+          "#603119",
+          "#884B2D",
+          "#AD6A49",
+          "#CA8F73",
+          "#E8B8A2",
+          "#FFE6D7"
+        ]
+      },
+      "encre-recette-09": {
+        "role": "tertiary",
+        "displayName": "09 Blueberry White",
+        "canonical": "#3F3E73",
+        "oklch": "oklch(39.2% 0.088 282.4)",
+        "tonalRamp": [
+          "#09091A",
+          "#20203C",
+          "#3B3B61",
+          "#575889",
+          "#7677AE",
+          "#979AC9",
+          "#BEC0E7",
+          "#EAECFF"
+        ]
+      },
+      "encre-recette-10": {
+        "role": "tertiary",
+        "displayName": "10 Noisette Praliné",
+        "canonical": "#6B4A2B",
+        "oklch": "oklch(43.8% 0.064 63.1)",
+        "tonalRamp": [
+          "#130802",
+          "#312010",
+          "#523A25",
+          "#75573B",
+          "#977658",
+          "#B5987F",
+          "#D7BFAB",
+          "#FCEBDD"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Grand titre de l'accueil seulement."
+      },
+      "display-page": {
+        "displayName": "Display page",
+        "purpose": "Grand titre d'ouverture des autres pages, avec son mot en creux."
+      },
+      "titre-fiche": {
+        "displayName": "Titre fiche",
+        "purpose": "Nom de recette dans le passeport (encre de la recette) ; titre d'article jusqu'à 4.5rem."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titres de section."
+      },
+      "headline-piece": {
+        "displayName": "Headline piece",
+        "purpose": "Titre posé dans une pièce de papier (carte résultat, récit, détail, une, emballage)."
+      },
+      "headline-bandeau": {
+        "displayName": "Headline bandeau",
+        "purpose": "Titre d'un bandeau chocolat, grande phrase du pied de page."
+      },
+      "intertitre": {
+        "displayName": "Intertitre",
+        "purpose": "Intertitres numérotés de la page de carnet, citation du récit, familles d'ingrédients."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nom de recette du panneau, étiquettes volantes, titre du bon de contact."
+      },
+      "title-small": {
+        "displayName": "Title small",
+        "purpose": "Noms sous les photos du catalogue, titres d'article en liste, titres d'encarts et du pied."
+      },
+      "ton": {
+        "displayName": "Ton",
+        "purpose": "Ligne de caractère d'une recette, en sauge encre."
+      },
+      "signature": {
+        "displayName": "Signature",
+        "purpose": "« Une bouchée de bonheur. », en sauge encre."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Chapeau sous un grand titre, récit."
+      },
+      "lecture": {
+        "displayName": "Lecture",
+        "purpose": "Corps d'un article dans la page de carnet, 68ch au plus."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texte courant, 40 à 56 caractères par ligne au plus."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Consignes, notes de démonstration, dates, mentions, en encre douce."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Légende posée sur une photo, mention sous une vignette."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Texte des boutons et liens forts."
+      },
+      "label-medium": {
+        "displayName": "Label medium",
+        "purpose": "Tickets, onglets, liens de navigation, intitulés de champ et de question."
+      },
+      "label-small": {
+        "displayName": "Label small",
+        "purpose": "Noms sous les étiquettes, pastilles, filtres, bouton d'ajout du catalogue, noms de la réglette."
+      },
+      "number": {
+        "displayName": "Number",
+        "purpose": "Numéros 01 à 10, compteur, numéros d'article et d'intertitre ; chiffres à largeur fixe."
+      },
+      "number-tampon": {
+        "displayName": "Number tampon",
+        "purpose": "Gros numéro tamponné d'une recette (1.4 à 2.6rem selon le tampon)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pastille-repos",
+        "value": "0 6px 12px -6px rgb(62 33 19 / .55)",
+        "purpose": "Boutons imprimés au repos."
+      },
+      {
+        "name": "pastille-survol",
+        "value": "0 12px 18px -8px rgb(62 33 19 / .55)",
+        "purpose": "Bouton au survol (monte de 2px)."
+      },
+      {
+        "name": "pastille-appui",
+        "value": "0 2px 4px -2px rgb(62 33 19 / .5)",
+        "purpose": "Bouton pendant l'appui."
+      },
+      {
+        "name": "etiquette-posee",
+        "value": "0 0 0 5px var(--creme), 0 0 0 7px var(--encre-recette), 0 1px 2px rgb(62 33 19 / .3)",
+        "purpose": "Étiquette à plat : anneau crème, anneau d'encre, ombre courte."
+      },
+      {
+        "name": "etiquette-coin-souleve",
+        "value": "0 0 0 5px var(--creme), 0 0 0 7px var(--encre-recette), 0 14px 18px -6px rgb(62 33 19 / .45)",
+        "purpose": "Étiquette au survol."
+      },
+      {
+        "name": "etiquette-decollee",
+        "value": "0 0 0 5px var(--creme), 0 0 0 7px var(--encre-recette), 0 26px 26px -10px rgb(62 33 19 / .55)",
+        "purpose": "Étiquette choisie."
+      },
+      {
+        "name": "planche",
+        "value": "0 1px 0 rgb(255 255 255 / .5) inset, 0 2px 3px rgb(62 33 19 / .18), 0 24px 40px -22px rgb(62 33 19 / .55)",
+        "purpose": "Planche crème posée sur le kraft."
+      },
+      {
+        "name": "boite",
+        "value": "0 30px 50px -24px rgb(0 0 0 / .6)",
+        "purpose": "Boîte kraft et photo d'emballage sur un bandeau chocolat."
+      },
+      {
+        "name": "menu-mobile",
+        "value": "0 18px 30px -12px rgb(62 33 19 / .5)",
+        "purpose": "Carte du menu ouvert sur téléphone."
+      },
+      {
+        "name": "etiquette-volante",
+        "value": "drop-shadow(0 10px 14px rgb(62 33 19 / .3))",
+        "purpose": "Filtre (pas box-shadow) pour les cartes du journal découpées."
+      },
+      {
+        "name": "creux-support",
+        "value": "inset 0 2px 5px rgb(62 33 19 / .18)",
+        "purpose": "Support pointillé sous chaque étiquette."
+      },
+      {
+        "name": "creux-fenetre",
+        "value": "inset 0 3px 8px rgb(62 33 19 / .25)",
+        "purpose": "Fenêtre en soie de la boîte."
+      },
+      {
+        "name": "ticket-pose",
+        "value": "0 6px 12px -8px rgb(62 33 19 / .6)",
+        "purpose": "Ticket à cocher au repos."
+      },
+      {
+        "name": "ticket-coche",
+        "value": "inset 0 2px 5px rgb(0 0 0 / .3)",
+        "purpose": "Ticket coché, enfoncé dans la bande."
+      },
+      {
+        "name": "piece-posee",
+        "value": "0 2px 3px rgb(62 33 19 / .18), 0 24px 40px -22px rgb(62 33 19 / .55)",
+        "purpose": "Pièce en soie ou bande photo posée sur le kraft (planche sans liseré)."
+      },
+      {
+        "name": "carte-soulevee",
+        "value": "0 34px 34px -14px rgb(62 33 19 / .55)",
+        "purpose": "Sommet du soulèvement de la carte résultat."
+      },
+      {
+        "name": "une-survol",
+        "value": "0 2px 3px rgb(62 33 19 / .18), 0 34px 44px -22px rgb(62 33 19 / .6)",
+        "purpose": "Article à la une au survol (monte de 4px)."
+      },
+      {
+        "name": "photo-catalogue",
+        "value": "0 0 0 2px var(--encre-recette), 0 1px 2px rgb(62 33 19 / .3)",
+        "purpose": "Cadre photo du catalogue au repos ; survol 0 16px 20px -8px, retenu 0 20px 22px -10px avec anneau 3px."
+      },
+      {
+        "name": "mini-etiquette",
+        "value": "0 0 0 3px var(--creme), 0 0 0 5px var(--e), 0 1px 2px rgb(62 33 19 / .3)",
+        "purpose": "Mini-étiquette (réglette, à goûter aussi) ; survol 0 12px 16px -6px, courante 0 22px 22px -10px."
+      },
+      {
+        "name": "tampon",
+        "value": "0 0 0 5px var(--creme), 0 0 0 8px var(--encre-recette), 0 14px 18px -6px rgb(62 33 19 / .45)",
+        "purpose": "Tampon numéro rond."
+      },
+      {
+        "name": "photo-collee",
+        "value": "0 2px 3px rgb(62 33 19 / .2), 0 22px 30px -16px rgb(62 33 19 / .55)",
+        "purpose": "Tirage photo collé au ruban."
+      },
+      {
+        "name": "etiquette-etape",
+        "value": "0 2px 3px rgb(62 33 19 / .2), 0 14px 20px -12px rgb(62 33 19 / .55)",
+        "purpose": "Étiquette d'étape sur ficelle ; choisie : 0 26px 26px -12px .6."
+      },
+      {
+        "name": "etiquette-valeur",
+        "value": "0 10px 16px -10px rgb(62 33 19 / .5)",
+        "purpose": "Étiquette de valeur inclinée."
+      },
+      {
+        "name": "focus-champ",
+        "value": "0 0 0 3px rgb(96 53 31 / .18)",
+        "purpose": "Halo de focus d'un champ, avec bordure chocolat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Courbe unique (variable --ease) : départ vif, arrivée douce, pour tout soulèvement, appui et coche."
+      },
+      {
+        "name": "duree-appui",
+        "value": "0.18s",
+        "purpose": "Montée/enfoncement des boutons et choix de taille."
+      },
+      {
+        "name": "duree-couleur",
+        "value": "0.2s",
+        "purpose": "Changements de fond et de bordure."
+      },
+      {
+        "name": "duree-badge",
+        "value": "0.25s",
+        "purpose": "Fondu du badge « dans ma boîte »."
+      },
+      {
+        "name": "duree-etiquette",
+        "value": "0.35s",
+        "purpose": "Soulèvement / décollement d'étiquette, couleur du panneau recette, grossissement du badge."
+      },
+      {
+        "name": "pose",
+        "value": "@keyframes pose { from { transform: translateY(-18px) rotate(-12deg) scale(1.1); opacity: .2 } } 0.45s",
+        "purpose": "Un cookie se pose dans son alvéole."
+      },
+      {
+        "name": "reduire-animations",
+        "value": "@media (prefers-reduced-motion: reduce) : transitions à 0.01ms, animations coupées, défilement non animé",
+        "purpose": "Obligatoire sur toute nouvelle animation."
+      },
+      {
+        "name": "decollement-mobile",
+        "value": "translate(8%,-14%) scale(1.04)",
+        "purpose": "Étiquette choisie sur téléphone (bureau : translate(18%,-24%) scale(1.06)), sans rotation."
+      },
+      {
+        "name": "duree-etape",
+        "value": "0.4s",
+        "purpose": "Balancement et choix d'une étiquette d'étape sur la ficelle."
+      },
+      {
+        "name": "souleve",
+        "value": "@keyframes souleve { 45% { transform: translateY(-12px) rotate(-1.2deg) } } 0.55s",
+        "purpose": "La carte résultat se soulève puis se repose quand le choix des tickets change."
+      },
+      {
+        "name": "tampon",
+        "value": "@keyframes tampon { from { transform: rotate(-8deg) scale(1.6); opacity: 0 } } 0.5s",
+        "purpose": "Le tampon « Bien reçu » se pose après l'envoi du bon."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "catalogue-3",
+        "value": "1080px"
+      },
+      {
+        "name": "menu",
+        "value": "980px"
+      },
+      {
+        "name": "pages",
+        "value": "900px"
+      },
+      {
+        "name": "sections",
+        "value": "860px"
+      },
+      {
+        "name": "pied",
+        "value": "760px"
+      },
+      {
+        "name": "rangees-defilantes",
+        "value": "620px"
+      },
+      {
+        "name": "petit",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton pastille chocolat",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale : pastille imprimée qu'on enfonce.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Découvrir les 10 cookies <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-btn{--fond:var(--chocolat);--txt:var(--creme);display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:600 1.0625rem/1 var(--display);letter-spacing:.01em;text-decoration:none;cursor:pointer;background:var(--fond);color:var(--txt);border:2px solid var(--fond);border-radius:var(--r-pastille);box-shadow:0 6px 12px -6px rgb(var(--ombre)/.55);transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .2s} .ds-btn:hover{transform:translateY(-2px);box-shadow:0 12px 18px -8px rgb(var(--ombre)/.55)} .ds-btn:active{transform:translateY(1px) scale(.98);box-shadow:0 2px 4px -2px rgb(var(--ombre)/.5)} .ds-btn:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-btn[disabled]{opacity:.5;cursor:not-allowed;transform:none} .ds-btn svg{width:20px;height:20px}"
+    },
+    {
+      "name": "Bouton pastille sauge",
+      "kind": "button",
+      "refersTo": "button-sauge",
+      "description": "Action secondaire d'une paire.",
+      "html": "<a class=\"ds-btn ds-btn--sauge\" href=\"#\">Demander ce coffret</a>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-btn{--fond:var(--chocolat);--txt:var(--creme);display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:600 1.0625rem/1 var(--display);letter-spacing:.01em;text-decoration:none;cursor:pointer;background:var(--fond);color:var(--txt);border:2px solid var(--fond);border-radius:var(--r-pastille);box-shadow:0 6px 12px -6px rgb(var(--ombre)/.55);transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .2s} .ds-btn:hover{transform:translateY(-2px);box-shadow:0 12px 18px -8px rgb(var(--ombre)/.55)} .ds-btn:active{transform:translateY(1px) scale(.98);box-shadow:0 2px 4px -2px rgb(var(--ombre)/.5)} .ds-btn:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-btn[disabled]{opacity:.5;cursor:not-allowed;transform:none} .ds-btn svg{width:20px;height:20px} .ds-btn--sauge{--fond:var(--sauge);--txt:var(--creme)}"
+    },
+    {
+      "name": "Bouton sur chocolat",
+      "kind": "button",
+      "refersTo": "button-on-chocolat",
+      "description": "Pastille inversée crème sur le bandeau chocolat.",
+      "html": "<div style=\"background:#60351F;padding:24px;border-radius:18px\"><a class=\"ds-btn ds-btn--inverse\" href=\"#\">Remplir depuis la planche</a></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-btn{--fond:var(--chocolat);--txt:var(--creme);display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:600 1.0625rem/1 var(--display);letter-spacing:.01em;text-decoration:none;cursor:pointer;background:var(--fond);color:var(--txt);border:2px solid var(--fond);border-radius:var(--r-pastille);box-shadow:0 6px 12px -6px rgb(var(--ombre)/.55);transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .2s} .ds-btn:hover{transform:translateY(-2px);box-shadow:0 12px 18px -8px rgb(var(--ombre)/.55)} .ds-btn:active{transform:translateY(1px) scale(.98);box-shadow:0 2px 4px -2px rgb(var(--ombre)/.5)} .ds-btn:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-btn[disabled]{opacity:.5;cursor:not-allowed;transform:none} .ds-btn svg{width:20px;height:20px} .ds-btn--inverse{--fond:var(--creme);--txt:var(--chocolat);border-color:var(--creme);box-shadow:0 6px 12px -6px rgb(0 0 0 / .5)}"
+    },
+    {
+      "name": "Navigation et compteur de boîte",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Liens en pastille sur kraft, page courante en crème, compteur « Ma boîte ».",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Accueil</a><a href=\"#\">Nos cookies</a><a href=\"#\">Journal gourmand</a><a class=\"ds-boite\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 8l9-4 9 4v9l-9 4-9-4z\"/><path d=\"M3 8l9 4 9-4M12 12v9\"/></svg><span>Ma boîte</span><b>2</b></a></nav>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-nav{display:flex;align-items:center;gap:4px;padding:14px;background:var(--kraft);font-family:var(--texte)} .ds-nav a{padding:10px 12px;border-radius:var(--r-pastille);font-weight:600;font-size:.98rem;text-decoration:none;color:var(--encre)} .ds-nav a:hover{background:rgb(247 238 228 / .55)} .ds-nav a[aria-current]{background:var(--creme);color:var(--chocolat)} .ds-nav a:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-nav .ds-boite{display:inline-flex;align-items:center;gap:8px;padding:9px 14px 9px 12px;background:var(--creme);color:var(--chocolat);font:600 .98rem/1 var(--display);border:2px solid var(--chocolat)} .ds-boite svg{width:20px;height:20px} .ds-boite b{display:grid;place-items:center;min-width:26px;height:26px;padding:0 6px;border-radius:var(--r-pastille);background:var(--chocolat);color:var(--creme);font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Étiquette de recette",
+      "kind": "custom",
+      "refersTo": "recipe-label",
+      "description": "Signature : étiquette ronde deux encres, cerclée au repos d'un trait de prédécoupe pointillé 22px plus large ; survol = coin soulevé, choisie = décollée vers le haut et la droite sans rotation, le trou reste visible. Sur téléphone, grille 5 × 84px en 2 rangées qui défile sur le côté (scroll-snap, barre caramel fine), nom court sous chaque étiquette.",
+      "html": "<ul class=\"ds-grille\"><li class=\"ds-case\"><button class=\"ds-etiquette\" style=\"--encre-recette:#56663A\" aria-pressed=\"false\" aria-label=\"04, Pistachio Dream\"><span class=\"ds-photo\"></span><span class=\"ds-num\">04</span></button></li><li class=\"ds-case\"><button class=\"ds-etiquette\" style=\"--encre-recette:#9A2742\" aria-pressed=\"true\" aria-label=\"03, Raspberry Fleur de Sel\"><span class=\"ds-photo\"></span><span class=\"ds-num\">03</span></button></li></ul>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-grille{display:grid;grid-template-columns:repeat(2,110px);gap:34px 40px;list-style:none;margin:0;padding:24px;background:var(--creme);border-radius:22px} .ds-case{position:relative} .ds-case::before{content:\"\";position:absolute;top:-11px;left:50%;width:calc(100% + 22px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--dos);border:2px dashed rgb(var(--ombre)/.42);box-shadow:inset 0 2px 5px rgb(var(--ombre)/.18)} .ds-etiquette{position:relative;display:block;width:100%;aspect-ratio:1;padding:0;border:0;border-radius:50%;cursor:pointer;background:var(--creme);box-shadow:0 0 0 5px var(--creme),0 0 0 7px var(--encre-recette),0 1px 2px rgb(var(--ombre)/.3);transform-origin:70% 85%;transition:transform .35s var(--ease),box-shadow .35s var(--ease)} .ds-photo{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#C98F55,#8A5530)} .ds-num{position:absolute;left:50%;bottom:-10px;transform:translateX(-50%);min-width:40px;padding:3px 9px;border-radius:var(--r-pastille);background:var(--encre-recette);color:var(--creme);font:700 .95rem/1.1 var(--display);font-variant-numeric:tabular-nums;box-shadow:0 0 0 3px var(--creme)} .ds-etiquette:hover{transform:translate(5%,-8%);box-shadow:0 0 0 5px var(--creme),0 0 0 7px var(--encre-recette),0 14px 18px -6px rgb(var(--ombre)/.45)} .ds-etiquette:active{transform:translate(2%,-3%) scale(.98)} .ds-etiquette:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-etiquette[aria-pressed=\"true\"]{transform:translate(18%,-24%) scale(1.06);box-shadow:0 0 0 5px var(--creme),0 0 0 7px var(--encre-recette),0 26px 26px -10px rgb(var(--ombre)/.55)}"
+    },
+    {
+      "name": "Panneau recette",
+      "kind": "card",
+      "refersTo": "recipe-panel",
+      "description": "Bande à l'encre de la recette choisie, numéro dans un rond crème, bouton d'ajout inversé.",
+      "html": "<div class=\"ds-recette\" style=\"--encre-active:#56663A\"><div class=\"ds-recette__num\">04</div><div><h3>Pistachio Dream</h3><p class=\"ds-ton\">Doux et parfumé</p><p class=\"ds-desc\">Crème de pistache et éclats de pistaches torréfiées.</p></div></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-recette{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:16px 18px 16px 16px;border-radius:18px;background:var(--encre-active,var(--chocolat));color:var(--creme);font-family:var(--texte);transition:background-color .35s var(--ease)} .ds-recette__num{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--creme);color:var(--encre-active,var(--chocolat));font:700 1.5rem/1 var(--display);font-variant-numeric:tabular-nums} .ds-recette h3{margin:0;font:600 1.45rem/1.05 var(--display);color:var(--creme)} .ds-ton{margin:0;font:500 1.02rem/1.3 var(--display);opacity:.92} .ds-desc{margin:4px 0 0;font-size:.98rem}"
+    },
+    {
+      "name": "Choix de taille de boîte",
+      "kind": "chip",
+      "refersTo": "size-choice",
+      "description": "Groupe radio 4 / 6 / 10 sur le bandeau chocolat.",
+      "html": "<div class=\"ds-tailles\" role=\"radiogroup\" aria-label=\"Taille\"><button class=\"ds-taille\" role=\"radio\" aria-checked=\"false\"><b>4</b><span>cookies</span></button><button class=\"ds-taille\" role=\"radio\" aria-checked=\"true\"><b>6</b><span>cookies</span></button><button class=\"ds-taille\" role=\"radio\" aria-checked=\"false\"><b>10</b><span>la gamme</span></button></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-tailles{display:flex;gap:10px;padding:24px;background:var(--chocolat);border-radius:18px} .ds-taille{min-width:92px;padding:12px 16px;border-radius:18px;border:2px solid #A07A60;background:transparent;color:var(--creme);cursor:pointer;text-align:left;font-family:var(--display);transition:background-color .2s,border-color .2s,transform .18s var(--ease)} .ds-taille b{display:block;font-size:1.7rem;line-height:1;font-variant-numeric:tabular-nums} .ds-taille span{font-size:.9rem;opacity:.85} .ds-taille:hover{border-color:var(--creme);transform:translateY(-2px)} .ds-taille:focus-visible{outline:3px solid var(--creme);outline-offset:3px} .ds-taille[aria-checked=\"true\"]{background:var(--creme);color:var(--chocolat);border-color:var(--creme)}"
+    },
+    {
+      "name": "Pastilles de valeurs et « À venir »",
+      "kind": "chip",
+      "refersTo": "value-pill",
+      "description": "Pastilles informatives : contour sauge plein, ou contour pointillé pour « pas encore là ».",
+      "html": "<div class=\"ds-pastilles\"><span class=\"ds-valeur\">Gourmandise</span><span class=\"ds-valeur\">Soin</span><span class=\"ds-bientot\">À venir</span></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-pastilles{display:flex;flex-wrap:wrap;gap:8px;padding:20px;background:var(--soie)} .ds-valeur{padding:7px 14px;border-radius:var(--r-pastille);border:2px solid var(--sauge);color:var(--sauge);font:600 .95rem/1 var(--display)} .ds-bientot{padding:5px 12px;border-radius:var(--r-pastille);border:2px dashed currentColor;color:var(--encre);font:600 .85rem/1 var(--display)}"
+    },
+    {
+      "name": "Étiquette volante",
+      "kind": "card",
+      "refersTo": "hang-tag",
+      "description": "Carte du journal découpée comme une étiquette de sachet : coins coupés, œillet caramel, légère inclinaison.",
+      "html": "<div class=\"ds-tag\"><h3>Le cookie du mois</h3><p>Chaque mois, une recette de la planche passe sous les projecteurs.</p></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-tag{position:relative;max-width:300px;margin:12px;background:var(--creme);color:var(--encre);padding:44px 24px 22px;display:flex;flex-direction:column;gap:10px;font-family:var(--texte);clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%,0 22px);filter:drop-shadow(0 10px 14px rgb(var(--ombre)/.3));transform:rotate(-1.5deg)} .ds-tag::before{content:\"\";position:absolute;top:14px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--kraft);box-shadow:inset 0 0 0 3px var(--caramel)} .ds-tag h3{margin:0;font:600 1.5rem/1.05 var(--display);color:var(--chocolat)} .ds-tag p{margin:0}"
+    },
+    {
+      "name": "Boîte kraft à fenêtre",
+      "kind": "custom",
+      "refersTo": "kraft-box",
+      "description": "Boîte kraft, fenêtre en papier de soie, alvéoles rondes pleines ou pointillées. S'ouvre en état exemple (barre « Exemple d'assortiment » + pastille chocolat « Vider pour composer la mienne », étiquette « Exemple de boîte · n cookies »).",
+      "html": "<div class=\"ds-boite-k\"><p class=\"ds-exemple\">Exemple d'assortiment <button type=\"button\">Vider pour composer la mienne</button></p><div class=\"ds-fenetre\"><div class=\"ds-alveole ds-pleine\"><span class=\"ds-anum\">03</span></div><div class=\"ds-alveole ds-pleine\"><span class=\"ds-anum\">06</span></div><div class=\"ds-alveole\">3</div></div></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-boite-k{padding:26px;border-radius:20px;background:var(--kraft);box-shadow:0 30px 50px -24px rgb(0 0 0 / .6);max-width:360px} .ds-fenetre{background:var(--soie);border-radius:14px;padding:18px;display:grid;gap:12px;grid-template-columns:repeat(3,1fr);box-shadow:inset 0 3px 8px rgb(var(--ombre)/.25)} .ds-alveole{position:relative;aspect-ratio:1;border-radius:50%;border:2px dashed rgb(var(--ombre)/.3);display:grid;place-items:center;color:#8A6A55;font:600 .8rem/1.1 var(--display)} .ds-pleine{border:0;background:radial-gradient(circle at 35% 35%,#C98F55,#8A5530)} .ds-anum{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);padding:1px 7px;border-radius:var(--r-pastille);background:var(--chocolat);color:var(--creme);font-size:.72rem;box-shadow:0 0 0 2px var(--soie)} .ds-exemple{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:0 0 14px;color:var(--encre);font:600 1rem/1.2 var(--display)} .ds-exemple button{font:600 .92rem/1 var(--display);color:var(--creme);background:var(--chocolat);border:0;border-radius:var(--r-pastille);padding:9px 14px;cursor:pointer} .ds-exemple button:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px}"
+    },
+    {
+      "name": "Ticket à cocher",
+      "kind": "chip",
+      "refersTo": "ticket",
+      "description": "Ticket prédécoupé à encoches ; pointillé au repos, plein et enfoncé quand il est coché.",
+      "html": "<div class=\"ds-tickets\"><label class=\"ds-ticket\"><input type=\"radio\" name=\"envie\" checked><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Chocolat</span></label><label class=\"ds-ticket\"><input type=\"radio\" name=\"envie\"><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Fruité</span></label><label class=\"ds-ticket\"><input type=\"radio\" name=\"envie\"><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Gourmand</span></label></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-tickets{display:flex;flex-wrap:wrap;gap:10px;padding:20px;background:var(--kraft)} .ds-ticket{position:relative} .ds-ticket input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer} .ds-ticket span{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;background:var(--creme);color:var(--chocolat);border:2px dashed rgb(var(--ombre)/.5);font:600 1rem/1 var(--display);cursor:pointer;-webkit-mask:radial-gradient(circle 7px at 0 50%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 7px at 100% 50%,#0000 96%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 7px at 0 50%,#0000 96%,#000) left/51% 100% no-repeat,radial-gradient(circle 7px at 100% 50%,#0000 96%,#000) right/51% 100% no-repeat;box-shadow:0 6px 12px -8px rgb(var(--ombre)/.6);transition:transform .18s var(--ease),background-color .2s,color .2s,border-color .2s,box-shadow .18s var(--ease)} .ds-ticket span svg{width:16px;height:16px;display:none} .ds-ticket:hover span{transform:translateY(-2px)} .ds-ticket input:checked + span{background:var(--chocolat);color:var(--creme);border:2px solid var(--chocolat);transform:translateY(1px);box-shadow:inset 0 2px 5px rgb(0 0 0 / .3)} .ds-ticket input:checked + span svg{display:block} .ds-ticket input:focus-visible + span{outline:3px solid var(--chocolat);outline-offset:3px}"
+    },
+    {
+      "name": "Carte résultat du trieur",
+      "kind": "card",
+      "refersTo": "result-card",
+      "description": "Le cookie trouvé : photo tamponnée, nom à son encre, ton en sauge encre, boutons à son encre.",
+      "html": "<article class=\"ds-carte\" style=\"--encre-recette:#9A2742\"><div class=\"ds-carte__photo\"><span class=\"ds-tampon\">03</span><span class=\"ds-lui\">C'est lui</span></div><div class=\"ds-carte__corps\"><h2>Raspberry Fleur de Sel</h2><p class=\"ds-ton\">Fruité et acidulé</p><div class=\"ds-actions\"><a class=\"ds-btn\" href=\"#\">Voir la fiche</a><a class=\"ds-btn ds-btn--clair\" href=\"#\">Mettre dans ma boîte</a></div></div></article>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-carte{max-width:380px;background:var(--creme);border-radius:22px;padding:18px 18px 22px;box-shadow:0 1px 0 rgb(255 255 255 / .5) inset,0 2px 3px rgb(var(--ombre)/.18),0 24px 40px -22px rgb(var(--ombre)/.55);font-family:var(--texte)} .ds-carte__photo{position:relative;border-radius:16px;aspect-ratio:4/3;background:radial-gradient(circle at 40% 40%,#D9A0A8,#9A5A40)} .ds-tampon{position:absolute;left:16px;top:16px;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--creme);color:var(--encre-recette);box-shadow:0 0 0 5px var(--creme),0 0 0 8px var(--encre-recette),0 14px 18px -6px rgb(var(--ombre)/.45);font:700 1.7rem/1 var(--display);font-variant-numeric:tabular-nums} .ds-lui{position:absolute;right:14px;bottom:14px;padding:7px 14px;border-radius:var(--r-pastille);background:var(--encre-recette);color:var(--creme);font:600 .92rem/1 var(--display)} .ds-carte__corps{padding:20px 6px 0;display:grid;gap:8px} .ds-carte h2{margin:0;font:600 2rem/1 var(--display);color:var(--encre-recette)} .ds-ton{margin:0;font:500 1.15rem/1.2 var(--display);color:var(--sauge-encre)} .ds-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px} .ds-btn{--fond:var(--encre-recette);--txt:var(--creme);display:inline-flex;align-items:center;min-height:52px;padding:0 22px;font:600 1rem/1 var(--display);text-decoration:none;background:var(--fond);color:var(--txt);border:2px solid var(--fond);border-radius:var(--r-pastille);box-shadow:0 6px 12px -6px rgb(var(--ombre)/.55);transition:transform .18s var(--ease),box-shadow .18s var(--ease)} .ds-btn:hover{transform:translateY(-2px);box-shadow:0 12px 18px -8px rgb(var(--ombre)/.55)} .ds-btn:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-btn--clair{--fond:var(--creme);--txt:var(--encre-recette);border-color:var(--encre-recette)}"
+    },
+    {
+      "name": "Étiquette photo du catalogue",
+      "kind": "card",
+      "refersTo": "catalogue-label",
+      "description": "Cadre crème à l'anneau d'encre, pastille numéro au coin, nom à l'encre, bouton d'ajout en contour.",
+      "html": "<div class=\"ds-recette-cat\" style=\"--encre-recette:#3F3E73\"><a class=\"ds-cadre\" href=\"#\"><span class=\"ds-img\"></span><span class=\"ds-num\">09</span></a><h3>Blueberry White</h3><button class=\"ds-ajout\" type=\"button\" aria-pressed=\"false\">+ Ma boîte</button></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-recette-cat{width:190px;display:grid;gap:12px;padding:20px;font-family:var(--texte)} .ds-cadre{position:relative;display:block;border-radius:18px;background:var(--creme);padding:7px;box-shadow:0 0 0 2px var(--encre-recette),0 1px 2px rgb(var(--ombre)/.3);transition:box-shadow .35s var(--ease),transform .35s var(--ease)} .ds-cadre:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 0 0 2px var(--encre-recette),0 16px 20px -8px rgb(var(--ombre)/.5)} .ds-cadre:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-img{display:block;aspect-ratio:1;border-radius:12px;background:radial-gradient(circle at 40% 40%,#D8C2A0,#7A5A44)} .ds-num{position:absolute;left:-8px;top:-10px;min-width:40px;padding:3px 9px;border-radius:var(--r-pastille);background:var(--encre-recette);color:var(--creme);font:700 .95rem/1.1 var(--display);font-variant-numeric:tabular-nums;text-align:center;box-shadow:0 0 0 3px var(--creme)} .ds-recette-cat h3{margin:0;font:600 1.2rem/1.1 var(--display);color:var(--encre-recette)} .ds-ajout{justify-self:start;min-height:40px;padding:0 14px;border-radius:var(--r-pastille);border:2px solid var(--encre-recette);background:transparent;color:var(--encre-recette);font:600 .9rem/1 var(--display);cursor:pointer;transition:background-color .2s,color .2s,transform .18s var(--ease)} .ds-ajout:hover{transform:translateY(-2px)} .ds-ajout[aria-pressed=\"true\"]{background:var(--encre-recette);color:var(--creme)}"
+    },
+    {
+      "name": "Onglets du passeport",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Pastilles sans contour sur un pointillé ; l'onglet actif prend l'encre de la recette.",
+      "html": "<div class=\"ds-onglets\" role=\"tablist\" style=\"--encre-recette:#56663A\"><button role=\"tab\" aria-selected=\"true\">Goût</button><button role=\"tab\" aria-selected=\"false\">Ingrédients</button><button role=\"tab\" aria-selected=\"false\">Allergènes</button><button role=\"tab\" aria-selected=\"false\">À marier avec</button></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-onglets{display:flex;gap:4px;padding:20px 20px 12px;background:var(--creme);border-bottom:2px dashed rgb(var(--ombre)/.22)} .ds-onglets button{min-height:44px;padding:0 14px;border-radius:var(--r-pastille);border:2px solid transparent;background:transparent;color:var(--encre);font:600 .98rem/1 var(--display);cursor:pointer;transition:background-color .2s,color .2s} .ds-onglets button:hover{background:var(--dos)} .ds-onglets button:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-onglets button[aria-selected=\"true\"]{background:var(--encre-recette);color:var(--creme)}"
+    },
+    {
+      "name": "Tampon numéro et vignette à venir",
+      "kind": "custom",
+      "refersTo": "recipe-stamp",
+      "description": "Tampon rond deux anneaux à l'encre de la recette ; emplacement photo vide en pointillés.",
+      "html": "<div class=\"ds-rang\"><span class=\"ds-tampon\" style=\"--encre-recette:#735A12\">05</span><figure class=\"ds-vignette\"><span class=\"ds-cadre-v\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"3\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/><path d=\"M8 6l1.5-2h5L16 6\"/></svg></span><figcaption>Texture<small>à venir</small></figcaption></figure></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-rang{display:flex;gap:32px;align-items:center;padding:24px;background:var(--creme)} .ds-tampon{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--creme);color:var(--encre-recette);box-shadow:0 0 0 5px var(--creme),0 0 0 8px var(--encre-recette),0 14px 18px -6px rgb(var(--ombre)/.45);font:700 2.25rem/1 var(--display);font-variant-numeric:tabular-nums;transform:rotate(8deg)} .ds-vignette{margin:0;width:96px;display:grid;gap:6px;text-align:center;font:600 .82rem/1.15 var(--display);color:var(--encre)} .ds-cadre-v{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;border:2px dashed rgb(var(--ombre)/.42);background:var(--dos);color:var(--encre-douce)} .ds-cadre-v svg{width:22px;height:22px} .ds-vignette small{display:block;margin-top:4px;font:500 .74rem/1 var(--texte);color:var(--encre-douce)}"
+    },
+    {
+      "name": "Étiquette d'étape sur ficelle",
+      "kind": "custom",
+      "refersTo": "step-tag",
+      "description": "Étiquette pendue à son fil, œillet caramel ; balance au survol, passe au chocolat quand elle est choisie.",
+      "html": "<div class=\"ds-ficelle\"><button class=\"ds-tag\" role=\"tab\" aria-selected=\"false\"><b>01</b><span>La pâte</span></button><button class=\"ds-tag\" role=\"tab\" aria-selected=\"true\"><b>02</b><span>Le repos</span></button></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-ficelle{display:flex;gap:18px;padding:44px 20px 30px;background:linear-gradient(#8A6043,#8A6043) 0 18px/100% 2px no-repeat,var(--kraft)} .ds-tag{position:relative;width:170px;padding:42px 18px 20px;border:0;border-radius:14px 14px 18px 18px;background:var(--creme);color:var(--encre);text-align:left;cursor:pointer;font:inherit;box-shadow:0 2px 3px rgb(var(--ombre)/.2),0 14px 20px -12px rgb(var(--ombre)/.55);transform-origin:50% -30px;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background-color .2s} .ds-tag::before{content:\"\";position:absolute;top:14px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--kraft);box-shadow:inset 0 0 0 3px var(--caramel)} .ds-tag::after{content:\"\";position:absolute;bottom:100%;left:50%;width:2px;height:22px;margin-left:-1px;background:#8A6043} .ds-tag b{display:block;font:700 2rem/1 var(--display);color:var(--caramel);font-variant-numeric:tabular-nums} .ds-tag span{display:block;margin-top:8px;font:600 1.25rem/1.1 var(--display);color:var(--chocolat)} .ds-tag:hover{transform:rotate(-3deg)} .ds-tag:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-tag[aria-selected=\"true\"]{background:var(--chocolat);transform:rotate(2deg) translateY(6px);box-shadow:0 2px 3px rgb(var(--ombre)/.2),0 26px 26px -12px rgb(var(--ombre)/.6)} .ds-tag[aria-selected=\"true\"] b{color:var(--kraft)} .ds-tag[aria-selected=\"true\"] span{color:var(--creme)}"
+    },
+    {
+      "name": "Champ du bon de contact",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Champ sur soie aux coins 14px ; focus chocolat avec halo ; erreur sur fond rosé.",
+      "html": "<div class=\"ds-bon\"><label class=\"ds-champ\">Ton prénom<input type=\"text\" placeholder=\"Camille\"></label><label class=\"ds-champ\">Ton e-mail<input type=\"email\" aria-invalid=\"true\" value=\"camille@\"><span class=\"ds-erreur\">Il manque la fin de l'adresse e-mail.</span></label></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-bon{display:grid;gap:18px;max-width:360px;padding:28px;background:var(--creme);border-radius:22px;font-family:var(--texte)} .ds-champ{display:grid;gap:7px;font:600 1rem/1.2 var(--display);color:var(--chocolat)} .ds-champ input{width:100%;box-sizing:border-box;min-height:52px;padding:12px 16px;border-radius:14px;border:2px solid rgb(var(--ombre)/.35);background:var(--soie);color:var(--encre);font:400 1.0625rem/1.4 var(--texte);caret-color:var(--chocolat);transition:border-color .2s,box-shadow .2s} .ds-champ input::placeholder{color:#8A6A55} .ds-champ input:hover{border-color:rgb(var(--ombre)/.6)} .ds-champ input:focus{outline:0;border-color:var(--chocolat);box-shadow:0 0 0 3px rgb(96 53 31 / .18)} .ds-champ input[aria-invalid=\"true\"]{border-color:#8A1F38;background:#FBEFEF} .ds-erreur{font:600 .9rem/1.3 var(--texte);color:#8A1F38}"
+    },
+    {
+      "name": "Filtres et catégorie du journal",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Filtres en pastille contour chocolat, actif plein ; catégorie en pastille sauge pleine.",
+      "html": "<div class=\"ds-filtres\"><button aria-pressed=\"true\">Tout</button><button aria-pressed=\"false\">Recettes</button><button aria-pressed=\"false\">Coulisses</button><span class=\"ds-categorie\">Recettes</span></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-filtres{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:20px;background:var(--kraft)} .ds-filtres button{min-height:44px;padding:0 16px;border-radius:var(--r-pastille);border:2px solid var(--chocolat);background:transparent;color:var(--chocolat);font:600 .95rem/1 var(--display);cursor:pointer;transition:background-color .2s,color .2s,transform .18s var(--ease)} .ds-filtres button:hover{transform:translateY(-2px)} .ds-filtres button:focus-visible{outline:3px solid var(--chocolat);outline-offset:3px} .ds-filtres button[aria-pressed=\"true\"]{background:var(--chocolat);color:var(--creme)} .ds-categorie{margin-left:12px;padding:5px 11px;border-radius:var(--r-pastille);background:var(--sauge);color:var(--creme);font:600 .85rem/1 var(--display)}"
+    },
+    {
+      "name": "Mentions honnêtes",
+      "kind": "custom",
+      "refersTo": "a-completer",
+      "description": "Surligneur [à compléter] et note « photo de démonstration » en encre douce.",
+      "html": "<div class=\"ds-mentions\"><p>Horaires : <em class=\"ds-ac\">[à compléter]</em></p><p class=\"ds-provisoire\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"14\" rx=\"3\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/><path d=\"M8 6l1.5-2h5L16 6\"/></svg>Photo de démonstration (source externe), à remplacer par les photos COOKIE ME.</p></div>",
+      "css": ":host{--creme:#F7EEE4;--chocolat:#60351F;--caramel:#A66B42;--sauge:#68704B;--kraft:#C8A379;--encre:#3E2113;--encre-douce:#4E311F;--dos:#EFE3D3;--soie:#FBF6EF;--sauge-encre:#353A20;--ombre:62 33 19;--display:\"Fredoka\",ui-rounded,system-ui,sans-serif;--texte:\"Figtree\",system-ui,sans-serif;--r-pastille:999px;--ease:cubic-bezier(.16,1,.3,1)} .ds-mentions{padding:20px;background:var(--kraft);font:400 1.0625rem/1.55 var(--texte);color:var(--encre)} .ds-mentions p{margin:0 0 10px} .ds-ac{background:#F1DFC9;padding:0 6px;border-radius:6px;font-style:normal;color:var(--chocolat);white-space:nowrap} .ds-provisoire{font-size:.82rem;color:var(--encre-douce)} .ds-provisoire svg{display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-right:6px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La planche d'étiquettes",
+    "overview": "Le site se lit comme un objet d'emballage qu'on tient en main. Le fond de page est du papier kraft (avec un léger grain), et tout ce qui se pose dessus est du papier imprimé : une planche crème d'étiquettes autocollantes prédécoupées, des étiquettes rondes numérotées, des pastilles imprimées en guise de boutons, des étiquettes volantes (comme celles qu'on accroche à un sachet), une boîte kraft à fenêtre garnie de papier de soie. Rien n'est « écran » : chaque élément doit pouvoir exister en papier.\n\nAutour de la planche, les autres pages forment le carnet de la biscuiterie, avec la même papeterie : des tickets prédécoupés qu'on coche pour trouver son cookie, une fiche « passeport » tamponnée de son numéro, des photos collées au ruban adhésif, des étiquettes d'étape enfilées sur une ficelle, une page de carnet pour lire, un bon prédécoupé pour écrire.\n\nL'impression se fait en deux encres. Le chocolat porte la marque ; chaque recette apporte sa propre encre (dix encres, une par cookie, de 01 à 10), et une étiquette n'en mélange jamais plus de deux. La densité est généreuse sans être chargée : de grands titres ronds et gourmands, du texte courant simple, de larges marges de kraft entre les pièces.\n\nLe mouvement est physique et court : une étiquette se soulève, une pastille s'enfonce quand on appuie, un ticket coché s'enfonce et son pointillé devient plein, l'ombre s'allonge quand le papier quitte le support. Rien ne bouge tout seul.",
+    "keyCharacteristics": [
+      "Fond kraft à grain, pièces de papier crème ou soie posées dessus.",
+      "Deux encres par pièce : un brun d'écriture (chocolat ou encre) + une encre de recette ou la sauge.",
+      "Formes rondes partout où l'on agit : boutons en pastille, étiquettes rondes, numéros en pastille, tampons ronds.",
+      "Traits pointillés pour dire « prédécoupé », « à cocher » ou « pas encore rempli ».",
+      "Ombres douces, brun chaud, toujours vers le bas ; plus le papier se soulève, plus l'ombre s'allonge.",
+      "Ce qui manque se voit : `[à compléter]` surligné, photos de démonstration signalées, emplacements vides en pointillés."
+    ],
+    "rules": [
+      {
+        "name": "La règle des deux encres",
+        "body": "Une étiquette, un bouton ou un panneau est imprimé avec deux encres au plus : son papier (crème, kraft ou soie) et une encre. Une étiquette de recette = crème + son encre de recette ; jamais deux encres de recette côte à côte sur la même pièce. Les bruns d'écriture (encre, encre douce, chocolat) comptent pour une seule encre. Une rangée d'étiquettes (planche, réglette, familles, « à goûter aussi ») est une suite de pièces : chaque mini-étiquette garde son encre, posée sur son propre anneau crème.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle de l'encre attitrée",
+        "body": "Chaque recette garde la même encre et le même numéro partout (planche, catalogue, carte résultat, fiche, réglette, boîte, article). On ne recolore pas une recette pour un effet de mise en page, et une encre de recette ne sert jamais à autre chose qu'à sa recette (ni erreur, ni catégorie, ni décor).",
+        "section": "colors"
+      },
+      {
+        "name": "La règle du numéro fixe",
+        "body": "Les recettes sont toujours numérotées sur deux chiffres (01 à 10), en Fredoka grasse à chiffres de largeur égale, dans une pastille ou un tampon de leur encre. Les autres suites numérotées (étapes, articles, intertitres) gardent les deux chiffres mais prennent le caramel ou le chocolat, jamais une encre de recette.",
+        "section": "typography"
+      },
+      {
+        "name": "La règle du mot en creux",
+        "body": "Un seul mot (ou groupe de mots) du grand titre peut être imprimé « en creux » : lettres crème cernées d'un trait chocolat de 3px. Une fois par page, jamais dans le texte courant.",
+        "section": "typography"
+      },
+      {
+        "name": "La règle du titre seul",
+        "body": "Un grand titre ouvre sa page ou sa section sans rien au-dessus : pas de petite ligne d'annonce, de catégorie ou de surtitre. La catégorie, la date et le temps de lecture d'un article vont dessous, dans la ligne de mentions.",
+        "section": "typography"
+      },
+      {
+        "name": "La règle de l'ombre qui s'allonge",
+        "body": "L'ombre suit la hauteur du papier : posé (2px), survolé (12 à 16px), décollé (22 à 26px), enfoncé (ombre intérieure). Une ombre ne grandit jamais sans que le papier bouge avec elle.",
+        "section": "elevation"
+      },
+      {
+        "name": "La règle du coin emboîté",
+        "body": "Une photo posée dans un cadre de papier prend le rayon du cadre moins son rembourrage (cadre 22px, marge 10px : photo 14px ; cadre 18px, marge 7px : photo 12px). Le papier et ce qu'il porte restent parallèles.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** poser chaque nouvelle pièce comme du papier sur le kraft : fond crème, soie ou kraft, coins pris dans l'échelle `rounded` (6 à 26px selon la taille).",
+      "**Do** imprimer chaque élément en deux encres au plus (règle des deux encres).",
+      "**Do** garder pour chaque recette son numéro (01 à 10) et son encre attitrée partout, en lisant l'encre dans `assets/cookies.js`.",
+      "**Do** faire les boutons en pastille ovale (999px), hauteur 52px, avec montée au survol et enfoncement à l'appui.",
+      "**Do** utiliser le trait pointillé 2px pour dire « prédécoupé », « à cocher » ou « vide », et le faire devenir plein quand on coche ou qu'on remplit.",
+      "**Do** utiliser des ombres brunes douces vers le bas, qui s'allongent quand le papier se soulève.",
+      "**Do** écrire le texte courant en encre (`--encre`), les textes secondaires en encre douce et le texte sur kraft en sauge encre plutôt qu'en sauge.",
+      "**Do** choisir une taille de texte dans l'échelle typographique plutôt qu'en créer une nouvelle.",
+      "**Do** garder les mouvements courts (0.18 à 0.55s, courbe ease-out `cubic-bezier(.16,1,.3,1)`) et les couper quand l'utilisateur demande moins d'animations.",
+      "**Do** dessiner les icônes en SVG au trait arrondi (épaisseur 2 à 3), en couleur du texte.",
+      "**Do** signaler ce qui manque : `[à compléter]` surligné, note « photo de démonstration », vignette « à venir » en pointillés."
+    ],
+    "donts": [
+      "**Don't** mettre trois encres sur une même étiquette, ni deux encres de recette côte à côte sur une pièce.",
+      "**Don't** recolorer une recette avec une autre encre que la sienne, ni prêter une encre de recette à un état (erreur, alerte) ou à un décor.",
+      "**Don't** écrire en noir pur ; le texte le plus foncé est l'encre (`--encre`).",
+      "**Don't** faire bouger un élément tout seul (pas de défilement automatique, pas d'animation en boucle) : tout mouvement répond à un geste.",
+      "**Don't** poser une petite ligne d'annonce, une catégorie ou un surtitre au-dessus d'un grand titre.",
+      "**Don't** utiliser le mot « en creux » plus d'une fois par page ni hors du grand titre.",
+      "**Don't** faire grandir une ombre sans que le papier bouge avec elle."
+    ]
+  }
+}

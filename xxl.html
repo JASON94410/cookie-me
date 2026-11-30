@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cookie XXL · COOKIE ME</title>
+<meta name="description" content="Le cookie XXL de COOKIE ME : un cookie rond de 1 kilo, dans la recette de votre choix. 70 €, à commander 72 heures à l'avance.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icone-32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icone-apple.png">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<style>
+.xxl-page{padding:48px 0 96px}
+.xxl-page .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.photo-xxl{position:sticky;top:88px}
+.plat{position:relative;padding:20px;border-radius:var(--r-panneau);background:var(--kraft);box-shadow:0 24px 40px -24px rgb(42 31 23 / .5)}
+.plat::before{content:"XXL";position:absolute;top:-14px;left:24px;padding:4px 12px;border-radius:8px;background:var(--accent);color:#fff;font:600 .875rem/1.2 var(--police);letter-spacing:.04em}
+.plat img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;transition:opacity .2s}
+.plat img.change{opacity:0}
+.legende{margin-top:16px;text-align:center;font-weight:500}
+.legende span{display:block;font-weight:400;font-size:.875rem;color:var(--texte-2)}
+.choix-fait strong{color:var(--texte);font-weight:500}
+h1{font-size:clamp(2.25rem,4vw,3.25rem);line-height:1.05;letter-spacing:-.03em}
+.accroche{margin-top:8px;font-size:1.25rem}
+.prix{display:flex;align-items:baseline;gap:12px;margin-top:20px;color:var(--texte-2);font-size:.9375rem}
+.prix strong{color:var(--texte);font-weight:500;font-size:2rem;font-variant-numeric:tabular-nums}
+.faits{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px;color:var(--texte-2);font-size:.9375rem}
+form{margin-top:40px;display:grid;gap:32px}
+.etape{border:0;margin:0;padding:0;display:grid;gap:12px}
+.etape legend,.etape>label{font-weight:500;font-size:1rem;padding:0}
+.etape legend span,.etape>label span{color:var(--discret);font-weight:400}
+.parfums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:12px}
+.parfums label{position:relative;display:flex;flex-direction:column;gap:6px;font-size:.8125rem;font-weight:500;line-height:1.3}
+.parfums input{position:absolute;opacity:0}
+.parfums img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;transition:transform .15s}
+.parfums label:hover img{transform:scale(1.03)}
+.parfums input:checked+img{outline:2px solid var(--accent);outline-offset:2px}
+.parfums input:focus-visible+img{outline:2px solid var(--accent);outline-offset:4px}
+.champ-xxl{width:100%;max-width:22rem;min-height:44px;padding:10px 12px;border-radius:var(--r-controle);border:1px solid rgb(42 31 23 / .2);background:var(--carte);color:var(--texte);font:inherit}
+.champ-xxl:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.aide{font-size:.875rem;color:var(--discret)}
+.choix-fait{color:var(--texte-2)}
+@media (max-width:900px){
+  .xxl-page{padding:32px 0 64px}
+  .xxl-page .wrap{grid-template-columns:1fr;gap:32px}
+  .photo-xxl{position:static;max-width:420px}
+  .parfums{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:520px){.parfums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="entete"></header>
+
+<main class="xxl-page">
+  <div class="wrap">
+    <div class="photo-xxl">
+      <div class="plat"><img id="photo" src="assets/photos/xxl-1kg-v2.webp" alt="Un cookie XXL rond de 1 kilo au cacao, avec des morceaux de chocolat noir, au lait et blanc, sur une planche en bois" width="1536" height="1024"></div>
+      <p class="legende" id="legende" aria-live="polite">Cookie XXL · 1 kg<span>Choisissez votre recette, la photo s'adapte</span></p>
+    </div>
+
+    <div>
+      <p class="num">Format XXL</p>
+      <h1>Le cookie XXL</h1>
+      <p class="accroche">1 kilo de pur plaisir</p>
+      <p class="prix"><strong>70 €</strong><span>le cookie de 1 kg</span></p>
+      <p class="faits"><span>Rond</span><span>À commander 72 heures à l'avance</span></p>
+
+      <form id="form-xxl" novalidate>
+        <fieldset class="etape">
+          <legend>1. Choisissez la recette</legend>
+          <p class="choix-fait" id="choix-fait">Les 10 recettes existent en XXL</p>
+          <div class="parfums" id="parfums"></div>
+        </fieldset>
+
+        <div class="etape">
+          <label for="date">2. Pour quand ?</label>
+          <input class="champ-xxl" type="date" id="date" name="date" required aria-describedby="aide-date">
+          <p class="aide" id="aide-date"></p>
+        </div>
+
+        <div class="etape">
+          <label for="mot">3. Un message sur le cookie <span>(facultatif)</span></label>
+          <input class="champ-xxl" id="mot" name="mot" maxlength="30" placeholder="Par exemple : Joyeux anniversaire Léa" aria-describedby="aide-mot">
+          <p class="aide" id="aide-mot">30 caractères au plus</p>
+        </div>
+
+        <div><button class="btn" type="submit">Demander mon cookie XXL</button></div>
+        <p class="note">Vous terminez votre demande sur la page Contact. Nous vous répondons sous 24 à 48 heures pour la confirmer.</p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="pied"></footer>
+
+<script src="assets/cookies.js?v=4"></script>
+<script>
+(() => {
+  const {COOKIES, trouver, cadre} = CM;
+  cadre("xxl.html");
+  const $ = s => document.querySelector(s);
+  const depart = new URLSearchParams(location.search).get("recette");
+
+  $("#parfums").innerHTML = COOKIES.map(c => `<label><input type="radio" name="recette" value="${c.n}"${c.n === depart ? " checked" : ""}><img src="${c.photo}" alt="" width="160" height="160" loading="lazy"><span>${c.nom}</span></label>`).join("");
+  // Au départ : la photo du cookie XXL ; dès qu'on choisit, la photo de la recette
+  const majChoix = () => {
+    const r = $('input[name="recette"]:checked'); if (!r) return;
+    const c = trouver(r.value), img = $("#photo");
+    $("#choix-fait").innerHTML = `Votre choix : <strong>${c.nom}</strong>, en cookie XXL de 1 kg`;
+    $("#legende").innerHTML = `${c.nom}<span>En format XXL : un seul cookie rond de 1 kg</span>`;
+    img.classList.add("change");
+    setTimeout(() => { img.src = c.photo; img.alt = `Cookie ${c.nom}, la recette choisie pour le cookie XXL de 1 kg`; img.classList.remove("change"); }, 180);
+  };
+  $("#parfums").addEventListener("change", majChoix); majChoix();
+
+  // Au plus tôt dans 3 jours (72 heures)
+  const tot = new Date(); tot.setDate(tot.getDate() + 3);
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const joli = d => d.toLocaleDateString("fr-FR", {weekday: "long", day: "numeric", month: "long"});
+  $("#date").min = iso(tot); $("#date").value = iso(tot);
+  $("#aide-date").textContent = `Au plus tôt le ${joli(tot)}`;
+
+  $("#form-xxl").addEventListener("submit", e => {
+    e.preventDefault();
+    if (!$('input[name="recette"]:checked')) { $("#choix-fait").textContent = "Choisissez d'abord une recette"; $("#parfums input").focus(); return; }
+    const d = $("#date");
+    if (!d.value || d.value < d.min) { d.setAttribute("aria-invalid", "true"); $("#aide-date").textContent = `Choisissez une date à partir du ${joli(tot)} : il nous faut 72 heures`; d.focus(); return; }
+    const [a, m, j] = d.value.split("-").map(Number);
+    const choix = {recette: $('input[name="recette"]:checked').value, date: joli(new Date(a, m - 1, j)), mot: $("#mot").value.trim()};
+    try { localStorage.setItem("cm-xxl", JSON.stringify(choix)); } catch {}
+    location.href = "contact.html?sujet=xxl";
+  });
+})();
+</script>
+</body>
+</html>

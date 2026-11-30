@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notre histoire · COOKIE ME</title>
+<meta name="description" content="Qui fait les cookies COOKIE ME, et pourquoi dix recettes aussi différentes.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icone-32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icone-apple.png">
+<link rel="stylesheet" href="assets/site.css?v=5">
+<style>
+.ouverture{padding:56px 0 64px}
+.ouverture .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
+.ouverture img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-carte)}
+.recit{padding:32px 0 64px}
+.recit .wrap{max-width:720px}
+.recit p{font-size:1.125rem;line-height:1.7}
+.recit p+p{margin-top:20px}
+.recit blockquote{margin:40px 0 0;padding-left:20px;border-left:2px solid var(--accent);font-size:1.375rem;line-height:1.4;font-weight:500}
+.valeurs{padding:32px 0 64px}
+.valeurs .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}
+.valeurs dl{margin:0;border-top:1px solid var(--trait)}
+.valeurs dl div{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--trait)}
+.valeurs dt{font-weight:500}
+.valeurs dd{margin:0;color:var(--texte-2)}
+.bref{padding:32px 0 0}
+.bref .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}
+.bref dl{margin:0;display:grid;grid-template-columns:180px 1fr;gap:12px 24px}
+.bref dt{color:var(--discret)}
+.bref dd{margin:0}
+@media (max-width:860px){
+  .ouverture .wrap,.valeurs .wrap,.bref .wrap{grid-template-columns:1fr;gap:24px}
+  .valeurs dl div,.bref dl{grid-template-columns:1fr;gap:4px}
+  .bref dd{margin-bottom:12px}
+}
+</style>
+</head>
+<body>
+<header class="entete"></header>
+
+<main>
+  <section class="ouverture" aria-labelledby="titre">
+    <div class="wrap">
+      <div>
+        <h1 class="titre-page" id="titre">Notre histoire</h1>
+        <p class="intro">COOKIE ME fait des cookies artisanaux : dix recettes généreuses, préparées avec soin, des classiques aux associations plus inattendues.</p>
+        <div class="actions"><a class="btn" href="cookies.html">Voir les dix cookies</a></div>
+      </div>
+      <img src="assets/photos/02-salted-caramel.webp" alt="Cookie Salted Caramel cassé, le caramel coule" width="1186" height="1192">
+    </div>
+  </section>
+
+  <section class="recit" aria-label="Notre démarche">
+    <div class="wrap">
+      <p>Nous pensons que les bons moments commencent souvent par une petite gourmandise. Alors nous faisons des cookies épais, avec beaucoup de garniture, que l'on a envie de casser en deux.</p>
+      <p>À côté du chocolat noir, qui reste notre classique, nous aimons les associations moins attendues : framboise et fleur de sel, pistache, citron. Chaque recette a son goût bien à elle.</p>
+      <p>Notre idée est simple : qu'une pause sucrée devienne un vrai moment de plaisir.</p>
+      <blockquote>Le goût du fait maison, avec un peu de créativité</blockquote>
+    </div>
+  </section>
+
+  <section class="valeurs" aria-labelledby="titre-valeurs">
+    <div class="wrap">
+      <h2 class="titre-section" id="titre-valeurs">Ce qui compte pour nous</h2>
+      <dl>
+        <div><dt>Gourmandise</dt><dd>Des cookies épais, généreux, avec un vrai centre</dd></div>
+        <div><dt>Soin</dt><dd>Chaque fournée est préparée avec attention</dd></div>
+        <div><dt>Créativité</dt><dd>Quelques recettes qu'on ne trouve pas partout</dd></div>
+        <div><dt>Convivialité</dt><dd>Un cookie se partage, en boîte, au bureau, en famille</dd></div>
+        <div><dt>Responsabilité</dt><dd>Nous ne promettons que ce que nous pouvons tenir</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="bref" aria-labelledby="titre-bref">
+    <div class="wrap">
+      <h2 class="titre-section" id="titre-bref">En bref</h2>
+      <div>
+        <dl>
+          <dt>Création</dt><dd>Les dix recettes sont imaginées par Jay</dd>
+          <dt>Fondée par</dt><dd>Jay</dd>
+          <dt>Atelier</dt><dd>Jay prépare chaque fournée</dd>
+          <dt>Ce que nous faisons</dt><dd>Dix cookies, en boîte de 4, 6 ou 10</dd>
+        </dl>
+        <p style="margin-top:32px"><a class="lien" href="savoir-faire.html">Voir comment nous les faisons</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied"></footer>
+<script src="assets/cookies.js?v=4"></script>
+<script>CM.cadre("histoire.html");</script>
+</body>
+</html>
