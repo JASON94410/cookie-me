@@ -276,7 +276,7 @@ MERES = [
       "sections": [
        ("Varier les goûts", ["Avec un groupe, mélangez chocolatés et fruités : chacun trouve le sien."]),
        ("Les grandes commandes", ["Nous acceptons les grandes commandes pour les entreprises. Passez votre commande au moins une semaine à l'avance."]),
-       ("Les récupérer", ["Vous pouvez venir la chercher au 121 rue du Paradis, à Paris, ou vous la faire livrer."]),
+       ("Les récupérer", ["Vous pouvez venir la chercher à notre atelier de Champigny-sur-Marne, ou vous la faire livrer."]),
       ],
       "bref": ["2 à 3 cookies par personne", "Commander une semaine avant", "Retrait ou livraison"],
       "cookies": ["07", "03"], "cta": "contact"},

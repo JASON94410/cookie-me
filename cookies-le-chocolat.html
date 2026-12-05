@@ -3,9 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le chocolat · Les saveurs du cookie · COOKIE ME</title>
-<meta name="description" content="Noir, lait ou blanc, en pépites ou en morceaux : le chocolat fait le caractère du cookie.">
+<!-- seo:debut -->
+<title>Cookies au chocolat : choisir et doser · COOKIE ME</title>
+<meta name="description" content="Quel chocolat choisir, pépites ou chocolat haché, pourquoi de la fleur de sel : tout sur le chocolat dans les cookies, avec les choix de notre atelier.">
 <link rel="canonical" href="https://cookie-me.vercel.app/cookies-le-chocolat">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="COOKIE ME">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Cookies au chocolat : choisir et doser · COOKIE ME">
+<meta property="og:description" content="Quel chocolat choisir, pépites ou chocolat haché, pourquoi de la fleur de sel : tout sur le chocolat dans les cookies, avec les choix de notre atelier.">
+<meta property="og:url" content="https://cookie-me.vercel.app/cookies-le-chocolat">
+<meta property="og:image" content="https://cookie-me.vercel.app/assets/photos/01-dark-choco.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Bakery","LocalBusiness"],"@id":"https://cookie-me.vercel.app/#boutique","name":"COOKIE ME","slogan":"Une bouchée de bonheur","description":"Biscuiterie artisanale à Champigny-sur-Marne : 10 cookies épais faits main au chocolat Valrhona, en boîte de 4, 6 ou 10, et un cookie XXL de 1 kg.","url":"https://cookie-me.vercel.app/","logo":"https://cookie-me.vercel.app/assets/icone-192.png","image":"https://cookie-me.vercel.app/assets/photos/01-dark-choco.webp","email":"jason.seban.pati@hotmail.fr","address":{"@type":"PostalAddress","addressLocality":"Champigny-sur-Marne","postalCode":"94500","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Champigny-sur-Marne"},{"@type":"AdministrativeArea","name":"Val-de-Marne"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],"priceRange":"26 € – 70 €","currenciesAccepted":"EUR","founder":{"@type":"Person","name":"Jay","jobTitle":"Chef pâtissier"},"knowsAbout":["cookies","pâtisserie","chocolat Valrhona","cookie géant"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Cookies COOKIE ME","itemListElement":[{"@type":"Offer","name":"Boîte de 4 cookies","price":"26.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Boîte de 6 cookies","price":"36.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Boîte de 10 cookies","price":"55.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Cookie XXL de 1 kg","price":"70.00","priceCurrency":"EUR","url":"https://cookie-me.vercel.app/xxl"}]}},{"@type":"CollectionPage","@id":"https://cookie-me.vercel.app/cookies-le-chocolat#page","url":"https://cookie-me.vercel.app/cookies-le-chocolat","name":"Cookies au chocolat : choisir et doser · COOKIE ME","description":"Quel chocolat choisir, pépites ou chocolat haché, pourquoi de la fleur de sel : tout sur le chocolat dans les cookies, avec les choix de notre atelier.","inLanguage":"fr-FR","isPartOf":{"@id":"https://cookie-me.vercel.app/#site"},"about":{"@id":"https://cookie-me.vercel.app/#boutique"},"primaryImageOfPage":"https://cookie-me.vercel.app/assets/photos/01-dark-choco.webp","dateModified":"2026-12-05"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://cookie-me.vercel.app/"},{"@type":"ListItem","position":2,"name":"Le blog","item":"https://cookie-me.vercel.app/journal"},{"@type":"ListItem","position":3,"name":"Les saveurs du cookie","item":"https://cookie-me.vercel.app/saveurs-du-cookie"},{"@type":"ListItem","position":4,"name":"Le chocolat","item":"https://cookie-me.vercel.app/cookies-le-chocolat"}]}]}</script>
+<!-- seo:fin -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/icone-32.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icone-apple.png">
@@ -13,7 +24,13 @@
 <link rel="stylesheet" href="assets/blog.css?v=1">
 </head>
 <body>
-<header class="entete"></header>
+<header class="entete"><div class="wrap">
+      <a class="logo" href="index.html" aria-label="COOKIE ME, accueil"><svg aria-hidden="true"><use href="#logo-rond"/></svg><span>COOKIE ME</span></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul id="menu"><li><a href="index.html">Accueil</a></li><li><a href="cookies.html">Nos cookies</a></li><li><a href="histoire.html">Notre histoire</a></li><li><a href="savoir-faire.html">Fabrication</a></li><li><a href="journal.html" aria-current="page">Le blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+        <a class="boite-lien" href="index.html#boite"><svg aria-hidden="true"><use href="#i-boite"/></svg><span>Ma boîte</span><b id="compteur" aria-label="cookies dans ma boîte">0</b></a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </nav></div></header>
 <main class="blogp">
   <div class="wrap">
     <nav class="ariane" aria-label="Fil d'Ariane"><ol><li><a href="journal.html">Le blog</a></li><li><a href="saveurs-du-cookie.html">Les saveurs du cookie</a></li></ol></nav>
@@ -30,7 +47,10 @@
     <div class="voisins"><p class="meta">Dans la même rubrique</p><ul><li><a href="cookies-fruits-et-fruits-secs.html">Fruits et fruits secs</a></li><li><a href="cookies-allergies-et-envies.html">Allergies et envies</a></li></ul></div>
   </div>
 </main>
-<footer class="pied"></footer>
+<footer class="pied"><div class="wrap">
+      <div><p class="signature">Une bouchée de bonheur</p><p style="margin-top:8px;color:var(--texte-2)">Une question ou un coffret à offrir : <a class="lien" href="contact.html">écrivez-nous</a></p></div>
+      <div><h2>Nous trouver</h2><ul><li>Champigny-sur-Marne (Val-de-Marne)</li><li>7 jours sur 7, de 10 h à 19 h</li><li><a href="mailto:jason.seban.pati@hotmail.fr">jason.seban.pati@hotmail.fr</a></li></ul></div>
+      <div><h2>Nous suivre</h2><ul><li><a href="https://www.instagram.com/accounts/emailsignup/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li><li><a href="journal.html">Le blog</a></li></ul></div></div></footer>
 <script src="assets/cookies.js?v=4"></script>
 <script>CM.cadre("journal.html");</script>
 </body>

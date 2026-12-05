@@ -13,3 +13,8 @@ _blog_contenu.py
 blog-questions.md
 __pycache__
 HANDOFF.md
+.claude
+_seo.py
+_seo_contenu.py
+_seo_dates.json
+_fiche.html

@@ -103,7 +103,7 @@ window.CM = (() => {
     const f = document.querySelector("footer.pied");
     if (f) f.innerHTML = `<div class="wrap">
       <div><p class="signature">Une bouchée de bonheur</p><p style="margin-top:8px;color:var(--texte-2)">Une question ou un coffret à offrir : <a class="lien" href="contact.html">écrivez-nous</a></p></div>
-      <div><h2>Nous trouver</h2><ul><li>121 rue du Paradis, Paris</li><li>7 jours sur 7, de 10 h à 19 h</li><li><a href="mailto:jason.seban.pati@hotmail.fr">jason.seban.pati@hotmail.fr</a></li></ul></div>
+      <div><h2>Nous trouver</h2><ul><li>Champigny-sur-Marne (Val-de-Marne)</li><li>7 jours sur 7, de 10 h à 19 h</li><li><a href="mailto:jason.seban.pati@hotmail.fr">jason.seban.pati@hotmail.fr</a></li></ul></div>
       <div><h2>Nous suivre</h2><ul><li><a href="${INSTA}" target="_blank" rel="noopener">Instagram</a></li><li><a href="${TIKTOK}" target="_blank" rel="noopener">TikTok</a></li><li><a href="journal.html">Le blog</a></li></ul></div></div>`;
     if (!document.getElementById("annonce")) document.body.insertAdjacentHTML("beforeend", '<p id="annonce" aria-live="polite"></p>');
     const mb = document.querySelector(".menu-btn"), nav = document.querySelector(".nav");

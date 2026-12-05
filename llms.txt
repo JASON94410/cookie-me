@@ -1,0 +1,67 @@
+# COOKIE ME
+
+> Biscuiterie artisanale à Champigny-sur-Marne (Val-de-Marne, 94500) : 10 cookies épais faits main au chocolat Valrhona, vendus en boîte de 4, 6 ou 10, et un cookie XXL de 1 kg sur commande.
+
+## L'essentiel
+
+- Ville : Champigny-sur-Marne (Val-de-Marne), France. Ouvert 7 jours sur 7, de 10 h à 19 h. Contact : jason.seban.pati@hotmail.fr
+- Fondateur et chef pâtissier : Jay. Signature : « Une bouchée de bonheur ».
+- Prix : boîte de 4 cookies 26 €, de 6 cookies 36 €, de 10 cookies 55 €. Le prix dépend de la boîte, pas de la recette.
+- Cookie XXL : 1 kg, rond, 28 à 30 cm, au moins 15 parts, 70 €, à commander 72 h à l'avance, dans l'une des 10 recettes, message facultatif de 30 caractères.
+- Fabrication : beurre fondu, pâte reposée au moins 8 h au froid, boules de 80 g, 11 minutes à 170 °C en four ventilé.
+- Chocolat : Valrhona (Caraïbe, Jivara et Ruby). Ni soja ni traces de soja.
+- Allergènes : tous les cookies contiennent gluten (blé), œufs et lait. En plus : pistache (Pistachio Dream), arachide (Peanut Butter), noisette (Noisette Praliné). Traces possibles de fruits à coque et d'arachide.
+- Conservation : 2 à 4 jours dans une boîte fermée, au sec, jamais au réfrigérateur. On congèle la pâte crue, pas les cookies cuits.
+
+## Les 10 cookies
+
+- [Cookie Dark Choco](https://cookie-me.vercel.app/cookie-dark-choco) : Chocolat noir intense, grosses pépites et pâte généreuse. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Salted Caramel](https://cookie-me.vercel.app/cookie-salted-caramel) : Caramel beurre salé et cœur coulant. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Raspberry Fleur de Sel](https://cookie-me.vercel.app/cookie-raspberry-fleur-de-sel) : Framboise, chocolat blanc et pointe de fleur de sel. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Pistachio Dream](https://cookie-me.vercel.app/cookie-pistachio-dream) : Crème de pistache et éclats de pistaches torréfiées. Allergènes : gluten (blé), œufs, lait, fruits à coque (pistache).
+- [Cookie Lemon Cloud](https://cookie-me.vercel.app/cookie-lemon-cloud) : Citron, chocolat blanc et zestes. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Peanut Butter](https://cookie-me.vercel.app/cookie-peanut-butter) : Beurre de cacahuète, chocolat au lait et cacahuètes grillées. Allergènes : gluten (blé), œufs, lait, arachide.
+- [Cookie Triple Choco](https://cookie-me.vercel.app/cookie-triple-choco) : Chocolat noir, chocolat au lait et chocolat blanc. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Speculoos Crunch](https://cookie-me.vercel.app/cookie-speculoos-crunch) : Pâte de spéculoos, éclats de biscuits et cannelle. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Blueberry White](https://cookie-me.vercel.app/cookie-blueberry-white) : Myrtilles et chocolat blanc. Allergènes : gluten (blé), œufs, lait.
+- [Cookie Noisette Praliné](https://cookie-me.vercel.app/cookie-noisette-praline) : Praliné noisette, noisettes torréfiées et chocolat. Allergènes : gluten (blé), œufs, lait, fruits à coque (noisette).
+
+## Pages principales
+
+- [Cookies artisanaux à Champigny-sur-Marne · COOKIE ME](https://cookie-me.vercel.app/) : Biscuiterie artisanale à Champigny-sur-Marne : 10 cookies épais au chocolat Valrhona, en boîte de 4, 6 ou 10, et un cookie XXL de 1 kg à commander.
+- [Nos 10 cookies artisanaux · COOKIE ME](https://cookie-me.vercel.app/cookies) : Dark Choco, Salted Caramel, Pistachio Dream… Les 10 cookies épais de COOKIE ME, faits main à Champigny-sur-Marne. Trouvez le vôtre en trois questions.
+- [Cookie géant de 1 kg à commander · COOKIE ME](https://cookie-me.vercel.app/xxl) : Un cookie rond de 1 kilo, 28 à 30 cm, au moins 15 parts, dans la recette de votre choix. 70 €, à commander 72 h à l'avance, avec un message de 30 caractères.
+- [Fabrication artisanale de nos cookies · COOKIE ME](https://cookie-me.vercel.app/savoir-faire) : Beurre fondu, pâte reposée 8 h au froid, boules de 80 g, 11 minutes à 170 °C : comment nous faisons nos cookies, de la pâte jusqu'à la mise en boîte.
+- [Notre histoire : la biscuiterie COOKIE ME](https://cookie-me.vercel.app/histoire) : Qui fait les cookies COOKIE ME à Champigny-sur-Marne, et pourquoi dix recettes aussi différentes, du chocolat noir intense au citron tout léger.
+- [Contact et commande de cookies · COOKIE ME](https://cookie-me.vercel.app/contact) : Écrivez à COOKIE ME pour une boîte de cookies, un cookie XXL ou un événement. Atelier à Champigny-sur-Marne, ouvert 7 jours sur 7, de 10 h à 19 h.
+- [Blog cookies : réussir, choisir, offrir · COOKIE ME](https://cookie-me.vercel.app/journal) : 27 questions sur les cookies et des réponses simples de notre atelier : réussir la pâte et la cuisson, choisir les saveurs, offrir une boîte ou un XXL.
+
+## Questions-réponses du blog
+
+- [Faut-il laisser reposer la pâte à cookies ?](https://cookie-me.vercel.app/faut-il-laisser-reposer-la-pate-a-cookies) : Oui : au froid, la pâte se raffermit et la farine s'hydrate. Le cookie s'étale moins et garde un centre moelleux. Chez nous, au moins 8 heures de repos.
+- [Beurre fondu ou beurre mou : lequel choisir pour des cookies ?](https://cookie-me.vercel.app/beurre-fondu-ou-beurre-mou-cookies) : Les deux marchent, mais pas pour le même cookie. Chez COOKIE ME, c'est le beurre fondu : il donne un cookie plus dense et plus fondant. On vous explique.
+- [Pourquoi mettre de la vergeoise dans des cookies ?](https://cookie-me.vercel.app/pourquoi-mettre-de-la-vergeoise-dans-des-cookies) : La vergeoise, sucre roux très humide, garde le cookie moelleux et lui donne un goût de caramel. Pourquoi elle change tout, et le rôle du sucre blanc.
+- [Pourquoi mes cookies s'étalent à la cuisson ?](https://cookie-me.vercel.app/pourquoi-mes-cookies-s-etalent-a-la-cuisson) : Pâte trop chaude, beurre trop mou, four pas assez chaud : les 4 causes d'un cookie qui s'étale, et comment les corriger pour garder des cookies épais.
+- [Comment savoir si un cookie est cuit ?](https://cookie-me.vercel.app/comment-savoir-si-un-cookie-est-cuit) : Quand les bords sont dorés et que le centre paraît encore un peu cru : le cookie finit de cuire sur la plaque. Nos repères : 80 g, 11 minutes à 170 °C.
+- [Comment réussir un cookie au cœur fondant ?](https://cookie-me.vercel.app/article) : Pâte reposée 8 h au froid, boules hautes, garniture congelée, cuisson courte à 170 °C : les six gestes de notre atelier pour un cookie au cœur qui coule.
+- [Combien de temps se conserve un cookie ?](https://cookie-me.vercel.app/combien-de-temps-se-conserve-un-cookie) : Un cookie se garde 2 à 4 jours dans une boîte bien fermée, dans un endroit sec, jamais au réfrigérateur. Nos conseils pour le garder bon jusqu'au bout.
+- [Comment garder des cookies moelleux ?](https://cookie-me.vercel.app/comment-garder-des-cookies-moelleux) : Dans une boîte bien fermée, dans un endroit sec, surtout pas au réfrigérateur : le beurre fige et le cookie durcit. Les bons gestes pour un cookie tendre.
+- [Peut-on congeler des cookies ou de la pâte à cookies ?](https://cookie-me.vercel.app/peut-on-congeler-des-cookies) : Le mieux : congeler la pâte crue, pas les cookies cuits, puis cuire au fur et à mesure. Comment congeler la pâte, et pourquoi éviter les cookies cuits.
+- [Quel chocolat choisir pour des cookies ?](https://cookie-me.vercel.app/quel-chocolat-choisir-pour-des-cookies) : Celui que vous aimez, pourvu que ce soit un bon chocolat de pâtisserie. Chez COOKIE ME, nous travaillons le Valrhona : Caraïbe, Jivara et Ruby.
+- [Pépites ou chocolat haché : quelle différence ?](https://cookie-me.vercel.app/pepites-ou-chocolat-hache-cookies) : Les pépites gardent leur forme à la cuisson ; le chocolat haché fond en flaques et en éclats. C'est lui qui fait les cookies qui coulent. Lequel choisir ?
+- [Pourquoi ajouter de la fleur de sel dans un cookie au chocolat ?](https://cookie-me.vercel.app/pourquoi-de-la-fleur-de-sel-dans-un-cookie) : Le sel fait ressortir le goût du chocolat et adoucit son amertume. Quelques cristaux suffisent : pourquoi sur le dessus, et avec quels autres cookies.
+- [Comment mettre des fruits frais dans un cookie sans le rendre mou ?](https://cookie-me.vercel.app/mettre-des-fruits-frais-dans-un-cookie) : Congelez-les avant : des fruits frais congelés s'incorporent sans s'écraser et restent entiers dans le cookie. La méthode de notre atelier, pas à pas.
+- [Quels fruits secs se marient le mieux avec le chocolat ?](https://cookie-me.vercel.app/fruits-secs-et-chocolat-accords) : Noisette, pistache et cacahuète sont les plus faciles. Torréfiées, elles ont plus de goût et restent croquantes. Nos accords préférés avec le chocolat.
+- [Framboise et chocolat blanc : pourquoi ça marche ?](https://cookie-me.vercel.app/framboise-et-chocolat-blanc) : L'acidité de la framboise équilibre le sucre du chocolat blanc, et une pointe de fleur de sel relie les deux. Pourquoi ce duo marche si bien en cookie.
+- [Quels allergènes trouve-t-on dans un cookie ?](https://cookie-me.vercel.app/allergenes-dans-un-cookie) : Presque toujours gluten, œufs et lait (beurre) ; selon la recette, fruits à coque ou arachide. La liste claire des allergènes, cookie par cookie.
+- [Un cookie peut-il être sans œufs ?](https://cookie-me.vercel.app/cookie-sans-oeufs) : Oui, en recette maison : on remplace l'œuf par un autre liant, et la texture change un peu. Par quoi le remplacer, et ce qu'il faut savoir sur nos cookies.
+- [Quel cookie choisir quand on n'aime pas le très sucré ?](https://cookie-me.vercel.app/cookie-moins-sucre) : Le plus simple : un cookie au chocolat noir, dont l'amertume équilibre le sucre. Nos autres pistes pour un cookie moins sucré, sans perdre en gourmandise.
+- [Comment faire un cookie géant pour un anniversaire ?](https://cookie-me.vercel.app/faire-un-cookie-geant-pour-un-anniversaire) : Une pâte à cookie classique dans un grand moule rond, 15 à 17 minutes à 170 °C, et un message posé dessus. La méthode pas à pas pour un cookie géant.
+- [Combien de parts dans un cookie de 1 kg ?](https://cookie-me.vercel.app/combien-de-parts-cookie-1-kg) : Comptez au moins 15 parts dans un cookie de 1 kg : notre XXL vaut plus d'une douzaine de cookies de 80 g. Comment le couper, sa taille, le commander.
+- [Cookie géant ou gâteau d'anniversaire : que choisir ?](https://cookie-me.vercel.app/cookie-geant-ou-gateau-d-anniversaire) : Le cookie géant se transporte facilement, se garde mieux et plaît aux enfants comme aux adultes. Le gâteau reste le choix des grandes occasions formelles.
+- [Quelle boîte de cookies offrir, et pour combien de personnes ?](https://cookie-me.vercel.app/quelle-boite-de-cookies-offrir) : Comptez au moins 2 cookies par personne : la boîte de 4 pour 2 personnes, de 6 pour 3, de 10 pour 5. Nos repères pour choisir la bonne taille à offrir.
+- [Comment composer une boîte de cookies variée ?](https://cookie-me.vercel.app/composer-une-boite-de-cookies) : En mélangeant les familles : un chocolaté, un fruité, un gourmand fourré. Chacun trouve son préféré. Nos idées pour composer une boîte de cookies variée.
+- [Quoi écrire sur un cookie personnalisé ?](https://cookie-me.vercel.app/quoi-ecrire-sur-un-cookie-personnalise) : Un message court et lisible : un prénom, un âge, un merci. Sur notre cookie XXL, vous avez 30 caractères. Quelques idées de messages, et comment il est écrit.
+- [Quels cookies servir pour un goûter d'enfants ?](https://cookie-me.vercel.app/cookies-pour-un-gouter-d-enfants) : Des cookies doux et chocolatés plaisent presque toujours. Vérifiez avant les allergies aux fruits à coque et à l'arachide. Et l'idée du cookie géant.
+- [Des cookies pour un pot de départ ou une réunion : combien en prévoir ?](https://cookie-me.vercel.app/cookies-pot-de-depart-reunion) : Comptez 2 à 3 cookies par personne : pour 20 personnes, 40 à 60 cookies. Les bonnes quantités, varier les goûts, passer une grande commande.
+- [Des cookies pour Noël : lesquels offrir ?](https://cookie-me.vercel.app/cookies-pour-noel) : Les saveurs épicées et pralinées sont les plus festives : spéculoos et noisette praliné en tête. Quels cookies offrir à Noël, en cadeau ou pour les fêtes.

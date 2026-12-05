@@ -130,14 +130,14 @@ for m in MERES:
             pid = lien(a)
             secs = "\n".join(f"        <h2>{html.escape(t)}</h2>\n" + "\n".join(f"        <p>{txt(p, a['titre'])}</p>" for p in ps) for t, ps in a["sections"])
             bref = "".join(f"<li>{html.escape(b)}</li>" for b in a["bref"])
-            cook = "".join(f'<li><a href="cookie.html?n={n}"><img src="{photo(n)[0]}" alt="" width="40" height="40" loading="lazy"><span>{NOMS[n]}</span></a></li>' for n in a["cookies"])
+            cook = "".join(f'<li><a href="cookie-{PHOTOS[n]}.html"><img src="{photo(n)[0]}" alt="" width="40" height="40" loading="lazy"><span>{NOMS[n]}</span></a></li>' for n in a["cookies"])
             freres = "".join(f'<li><a href="{lien(o)}">{html.escape(o["titre"])}</a></li>' for o in f["articles"] if o is not a)
             cu, ct = CTA[a["cta"]]
             aside_cook = f'<div><h2>Les cookies de cet article</h2><ul class="mini">{cook}</ul></div>' if cook else ""
             court = txt(a["court"], a["titre"])
             corps = f"""{ariane((m['titre'], m['slug'] + '.html'), (f['titre'], f['slug'] + '.html'))}
     <header class="tete">
-      <p class="meta">{html.escape(f['titre'])} · {lecture(a)} min de lecture</p>
+      <p class="meta">{html.escape(f['titre'])} · {lecture(a)} min de lecture · Par Jay, chef pâtissier</p>
       <h1>{html.escape(a['titre'])}</h1>
       <p class="reponse">{court}</p>
     </header>
@@ -174,10 +174,8 @@ for p, q in QUESTIONS:
 with open("blog-questions.md", "w", encoding="utf-8") as fh:
     fh.write("\n".join(lignes) + "\n")
 
-# Plan du site pour Google
-urls = ["", "cookies", "xxl", "histoire", "savoir-faire", "journal", "contact", "article"] + [n.removesuffix(".html") for n, _ in fichiers]
-with open("sitemap.xml", "w", encoding="utf-8") as fh:
-    fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
-    fh.write("".join(f"  <url><loc>{SITE}/{u}</loc></url>\n" for u in urls))
-    fh.write("</urlset>\n")
 print(len(fichiers), "pages,", len(vu), "questions")
+
+# Titres, résumés, données structurées, fiches cookies, sitemap.xml, robots.txt, llms.txt
+import _seo
+_seo.main()
