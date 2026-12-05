@@ -9,9 +9,10 @@
 <link rel="icon" href="assets/icone-32.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icone-apple.png">
 <link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/blog.css?v=1">
 <style>
 .article{padding:32px 0 0}
-.retour{display:inline-flex;align-items:center;gap:8px;font-size:.9375rem;color:var(--texte-2);text-decoration:none;margin-bottom:32px}
+.retour{display:inline-flex;align-items:center;gap:8px;font-size:.9375rem;color:var(--texte-2);text-decoration:none}
 .retour svg{width:16px;height:16px}
 .retour:hover{color:var(--texte)}
 .tete{max-width:720px}
@@ -43,7 +44,7 @@ aside ul img{width:40px;height:40px;border-radius:8px;object-fit:cover}
 
 <main class="article">
   <div class="wrap">
-    <a class="retour" href="journal.html"><svg aria-hidden="true"><use href="#i-retour"/></svg>Le blog</a>
+    <nav class="ariane" aria-label="Fil d'Ariane"><ol><li><a href="journal.html">Le blog</a></li><li><a href="reussir-ses-cookies.html">Réussir ses cookies maison</a></li><li><a href="cookies-la-cuisson.html">La cuisson</a></li></ol></nav>
     <header class="tete">
       <h1>Réussir un cookie au cœur fondant</h1>
       <p class="intro">Le cookie qui coule quand on le casse en deux, c'est une affaire de gestes, pas de chance. Voici les six que nous appliquons à chaque fournée.</p>
@@ -101,7 +102,7 @@ aside ul img{width:40px;height:40px;border-radius:8px;object-fit:cover}
     </div>
 
     <div class="suite">
-      <p class="meta">Prochain article : pourquoi laisser reposer la pâte (bientôt)</p>
+      <a class="retour" href="cookies-la-cuisson.html"><svg aria-hidden="true"><use href="#i-retour"/></svg>Toutes les questions sur la cuisson</a>
       <a class="btn" href="cookies.html">Voir nos cookies</a>
     </div>
   </div>

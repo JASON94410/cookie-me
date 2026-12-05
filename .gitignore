@@ -2,3 +2,4 @@
 .env*
 .DS_Store
 .impeccable/hook.cache.json
+__pycache__

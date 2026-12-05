@@ -28,6 +28,15 @@
 .billet h2{font-size:1.125rem;line-height:1.3}
 .billet p{color:var(--texte-2);font-size:.9375rem}
 .billet .lien{margin-top:auto;padding-top:8px;font-size:.9375rem}
+.rubriques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:24px 0 0;padding:0}
+.rubrique{display:flex;flex-direction:column;height:100%;border:1px solid var(--trait);border-radius:var(--r-carte);background:var(--carte);overflow:hidden;color:inherit;text-decoration:none;transition:background-color .15s}
+.rubrique:hover{background:var(--releve)}
+.rubrique img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.rubrique div{display:flex;flex-direction:column;gap:8px;padding:20px}
+.rubrique h3{font-size:1.25rem;letter-spacing:-.01em}
+.rubrique p{color:var(--texte-2);font-size:.9375rem}
+.sous-titre{margin-top:72px;font-size:1.5rem;letter-spacing:-.01em}
+@media (max-width:860px){.rubriques{grid-template-columns:1fr}}
 @media (max-width:960px){.billets{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){.une{grid-template-columns:1fr;gap:20px}}
 @media (max-width:600px){.billets{grid-template-columns:1fr}}
@@ -50,7 +59,15 @@
       </div>
     </a>
 
-    <div class="filtres" role="group" aria-label="Filtrer" id="filtres">
+    <h2 class="sous-titre">Nos trois rubriques</h2>
+    <ul class="rubriques">
+      <li><a class="rubrique" href="reussir-ses-cookies.html"><img src="assets/photos/01-dark-choco.webp" alt="" width="1200" height="1200" loading="lazy"><div><p class="meta">9 questions</p><h3>Réussir ses cookies maison</h3><p>La pâte, la cuisson et la conservation, expliquées simplement.</p></div></a></li>
+      <li><a class="rubrique" href="saveurs-du-cookie.html"><img src="assets/photos/03-raspberry-fleur-de-sel.webp" alt="" width="1200" height="1200" loading="lazy"><div><p class="meta">9 questions</p><h3>Les saveurs du cookie</h3><p>Chocolat, fruits, fruits secs, allergies : bien choisir son cookie.</p></div></a></li>
+      <li><a class="rubrique" href="offrir-des-cookies.html"><img src="assets/photos/xxl-1kg-v2.webp" alt="" width="1536" height="1024" loading="lazy"><div><p class="meta">9 questions</p><h3>Offrir et partager des cookies</h3><p>Cookie géant, boîte cadeau, goûters et fêtes.</p></div></a></li>
+    </ul>
+
+    <h2 class="sous-titre">Petites astuces</h2>
+    <div class="filtres" role="group" aria-label="Filtrer" id="filtres" style="margin-top:16px">
       <button class="filtre" type="button" aria-pressed="true" data-t="Tout">Tout</button>
       <button class="filtre" type="button" aria-pressed="false" data-t="Astuce">Astuces</button>
       <button class="filtre" type="button" aria-pressed="false" data-t="Histoire">Histoires</button>
@@ -71,7 +88,7 @@
     ["Histoire","08","D'où vient le spéculoos","Ce biscuit à la cannelle vient de Belgique et du nord de la France, où on le mange traditionnellement autour de la Saint-Nicolas. Nous l'avons glissé dans un cookie."],
     ["Astuce","01","Cassez-le, ne le coupez pas","Un cookie épais se casse à la main : le chocolat s'étire, le centre reste intact. Au couteau, il s'écrase."],
     ["Histoire","03","Pourquoi de la fleur de sel sur un cookie à la framboise","Le sel fait ressortir le sucré et l'acidité du fruit. Quelques cristaux suffisent pour que la framboise ait plus de goût."],
-    ["Astuce","07","Garder ses cookies moelleux","Dans une boîte bien fermée, à l'abri de l'humidité : ils se gardent 2 à 3 jours dans un endroit sec."],
+    ["Astuce","07","Garder ses cookies moelleux","Dans une boîte bien fermée, dans un endroit sec, jamais au réfrigérateur : ils se gardent 2 à 4 jours."],
     ["Astuce","04","Le bon accord pour le Pistachio Dream","Un latte ou un thé vert. La douceur du lait et l'amertume légère du thé laissent toute la place à la pistache."],
     ["Histoire","06","Un cookie à la cacahuète, pourquoi pas","Le beurre de cacahuète et le chocolat au lait forment un duo très apprécié outre-Atlantique. Ici, il donne un cookie épais au centre tendre."],
     ["Astuce","10","Gardez la noisette pour la fin","Au centre du Noisette Praliné, une noisette entière enrobée de praliné : c'est la dernière bouchée qu'on attend."],
