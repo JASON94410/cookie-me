@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le blog · COOKIE ME</title>
-<meta name="description" content="Le blog COOKIE ME : une astuce ou une petite histoire autour de chaque cookie.">
+<meta name="description" content="Le blog COOKIE ME : vos questions sur les cookies, classées en trois rubriques.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/icone-32.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/icone-apple.png">
@@ -16,18 +16,6 @@
 .une h2{font-size:clamp(1.75rem,3vw,2.25rem);letter-spacing:-.01em;margin-top:8px}
 .une p{margin-top:12px;color:var(--texte-2)}
 .une:hover h2{text-decoration:underline;text-underline-offset:4px}
-.filtres{display:flex;flex-wrap:wrap;gap:8px;margin:64px 0 24px}
-.filtre{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--trait);background:var(--carte);color:var(--texte-2);font:500 .875rem/1 var(--police)}
-.filtre:hover{background:var(--releve)}
-.filtre[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--sur-accent)}
-.billets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}
-.billet{display:flex;flex-direction:column;background:var(--carte);border:1px solid var(--trait);border-radius:var(--r-carte);overflow:hidden}
-.billet img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.billet__corps{display:flex;flex-direction:column;gap:8px;padding:20px;flex:1}
-.billet__tete{display:flex;justify-content:space-between;gap:12px}
-.billet h2{font-size:1.125rem;line-height:1.3}
-.billet p{color:var(--texte-2);font-size:.9375rem}
-.billet .lien{margin-top:auto;padding-top:8px;font-size:.9375rem}
 .rubriques{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:24px 0 0;padding:0}
 .rubrique{display:flex;flex-direction:column;height:100%;border:1px solid var(--trait);border-radius:var(--r-carte);background:var(--carte);overflow:hidden;color:inherit;text-decoration:none;transition:background-color .15s}
 .rubrique:hover{background:var(--releve)}
@@ -37,9 +25,7 @@
 .rubrique p{color:var(--texte-2);font-size:.9375rem}
 .sous-titre{margin-top:72px;font-size:1.5rem;letter-spacing:-.01em}
 @media (max-width:860px){.rubriques{grid-template-columns:1fr}}
-@media (max-width:960px){.billets{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:860px){.une{grid-template-columns:1fr;gap:20px}}
-@media (max-width:600px){.billets{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -48,7 +34,7 @@
 <main class="blog">
   <div class="wrap">
     <h1 class="titre-page">Le blog</h1>
-    <p class="intro">Une astuce ou une petite histoire autour de chaque cookie, pour mieux les déguster et les comprendre.</p>
+    <p class="intro">Vos questions sur les cookies, avec des réponses simples, classées en trois rubriques : les réussir, les choisir, les offrir.</p>
 
     <a class="une" href="article.html">
       <img src="assets/photos/01-dark-choco.webp" alt="Cookie Dark Choco cassé en deux, chocolat fondu" width="1198" height="1202">
@@ -65,53 +51,11 @@
       <li><a class="rubrique" href="saveurs-du-cookie.html"><img src="assets/photos/03-raspberry-fleur-de-sel.webp" alt="" width="1200" height="1200" loading="lazy"><div><p class="meta">9 questions</p><h3>Les saveurs du cookie</h3><p>Chocolat, fruits, fruits secs, allergies : bien choisir son cookie.</p></div></a></li>
       <li><a class="rubrique" href="offrir-des-cookies.html"><img src="assets/photos/xxl-1kg-v2.webp" alt="" width="1536" height="1024" loading="lazy"><div><p class="meta">9 questions</p><h3>Offrir et partager des cookies</h3><p>Cookie géant, boîte cadeau, goûters et fêtes.</p></div></a></li>
     </ul>
-
-    <h2 class="sous-titre">Petites astuces</h2>
-    <div class="filtres" role="group" aria-label="Filtrer" id="filtres" style="margin-top:16px">
-      <button class="filtre" type="button" aria-pressed="true" data-t="Tout">Tout</button>
-      <button class="filtre" type="button" aria-pressed="false" data-t="Astuce">Astuces</button>
-      <button class="filtre" type="button" aria-pressed="false" data-t="Histoire">Histoires</button>
-    </div>
-    <ul class="billets" id="billets"></ul>
   </div>
 </main>
 
 <footer class="pied"></footer>
 <script src="assets/cookies.js?v=4"></script>
-<script>
-(() => {
-  CM.cadre("journal.html");
-  const $ = s => document.querySelector(s);
-  /* [type, numéro du cookie, titre, texte] */
-  const BILLETS = [
-    ["Astuce","02","Le Salted Caramel se mange tiède","Quelques minutes dans un four doux, et le caramel redevient coulant. C'est comme ça qu'il est le meilleur."],
-    ["Histoire","08","D'où vient le spéculoos","Ce biscuit à la cannelle vient de Belgique et du nord de la France, où on le mange traditionnellement autour de la Saint-Nicolas. Nous l'avons glissé dans un cookie."],
-    ["Astuce","01","Cassez-le, ne le coupez pas","Un cookie épais se casse à la main : le chocolat s'étire, le centre reste intact. Au couteau, il s'écrase."],
-    ["Histoire","03","Pourquoi de la fleur de sel sur un cookie à la framboise","Le sel fait ressortir le sucré et l'acidité du fruit. Quelques cristaux suffisent pour que la framboise ait plus de goût."],
-    ["Astuce","07","Garder ses cookies moelleux","Dans une boîte bien fermée, dans un endroit sec, jamais au réfrigérateur : ils se gardent 2 à 4 jours."],
-    ["Astuce","04","Le bon accord pour le Pistachio Dream","Un latte ou un thé vert. La douceur du lait et l'amertume légère du thé laissent toute la place à la pistache."],
-    ["Histoire","06","Un cookie à la cacahuète, pourquoi pas","Le beurre de cacahuète et le chocolat au lait forment un duo très apprécié outre-Atlantique. Ici, il donne un cookie épais au centre tendre."],
-    ["Astuce","10","Gardez la noisette pour la fin","Au centre du Noisette Praliné, une noisette entière enrobée de praliné : c'est la dernière bouchée qu'on attend."],
-    ["Histoire","05","Le Lemon Cloud, le plus léger des dix","Des zestes de citron et du chocolat blanc, pour ceux qui préfèrent un cookie frais plutôt que très chocolaté."]
-  ];
-  $("#billets").innerHTML = BILLETS.map(([t, n, titre, texte]) => { const c = CM.trouver(n); return `
-    <li class="billet" data-t="${t}">
-      <img src="${c.photo}" alt="" loading="lazy" width="400" height="250">
-      <div class="billet__corps">
-        <div class="billet__tete"><span class="meta">${t}</span><span class="num" style="--encre:${c.encre}">${c.n} ${c.nom}</span></div>
-        <h2>${titre}</h2>
-        <p>${texte}</p>
-        <a class="lien" href="cookie.html?n=${c.n}">Voir le ${c.nom}</a>
-      </div>
-    </li>`; }).join("");
-  $("#filtres").addEventListener("click", e => {
-    const b = e.target.closest(".filtre"); if (!b) return;
-    document.querySelectorAll(".filtre").forEach(f => f.setAttribute("aria-pressed", f === b));
-    let n = 0;
-    document.querySelectorAll("#billets li").forEach(li => { const ok = b.dataset.t === "Tout" || li.dataset.t === b.dataset.t; li.hidden = !ok; n += ok; });
-    CM.annonce(`${n} billet${n > 1 ? "s" : ""}`);
-  });
-})();
-</script>
+<script>CM.cadre("journal.html");</script>
 </body>
 </html>

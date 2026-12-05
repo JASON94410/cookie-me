@@ -202,11 +202,11 @@ MERES = [
       "court": "Avec une pâte à cookie classique étalée dans un grand moule rond, cuite à 170 °C un peu plus longtemps qu'un cookie classique, et un message posé dessus.",
       "sections": [
        ("Le moule", ["Un grand moule rond ou un cercle à pâtisserie, posé sur une plaque avec du papier cuisson. Étalez la pâte bien froide sur une épaisseur régulière."]),
-       ("La cuisson", ["On reste à 170 °C, comme pour un cookie classique, et on le cuit un peu plus longtemps : entre 11 et 13 minutes. Surveillez les bords : ils doivent être dorés, le centre encore un peu tendre."]),
+       ("La cuisson", ["On reste à 170 °C, comme pour un cookie classique, et on le cuit un peu plus longtemps : entre 15 et 17 minutes. Surveillez les bords : ils doivent être dorés, le centre encore un peu tendre."]),
        ("Le message", ["Une fois le cookie froid, posez dessus une plaque en chocolat ou en pâte d'amande, sur laquelle vous écrivez le prénom ou le message."]),
        ("Sans rien faire", ["Notre cookie XXL de 1 kg se commande dans la recette de votre choix, avec un message de 30 caractères, 72 heures à l'avance."]),
       ],
-      "bref": ["Grand moule rond", "170 °C, 11 à 13 minutes", "Une plaque avec le message"],
+      "bref": ["Grand moule rond", "170 °C, 15 à 17 minutes", "Une plaque avec le message"],
       "cookies": [], "cta": "xxl"},
      {"slug": "combien-de-parts-cookie-1-kg", "titre": "Combien de parts dans un cookie de 1 kg ?", "photo": "xxl",
       "court": "Tout dépend de l'appétit de chacun, mais comptez au moins 15 parts. Un cookie classique pèse 80 g : notre XXL en vaut plus d'une douzaine.",
